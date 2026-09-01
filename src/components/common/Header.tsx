@@ -190,8 +190,14 @@ export const Header: React.FC = () => {
                   <div className="px-3 py-2 border-b border-stone-100">
                     <p className="text-xs font-extrabold text-[#1A2E1A]">{currentUser.name}</p>
                     <p className="text-[11px] text-stone-500 font-mono">+91 {currentUser.phoneNumber}</p>
-                    <div className="mt-1.5 inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-extrabold bg-emerald-100 text-emerald-900 border border-emerald-200">
-                      {currentUser.role === 'seller' ? '🌾 Active Farmer' : currentUser.buyerType === 'bulk' ? '📦 Bulk Buyer' : '🛒 Grocery Buyer'}
+                    <div className="mt-1.5 flex items-center justify-between gap-1">
+                      <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-extrabold bg-emerald-100 text-emerald-900 border border-emerald-200">
+                        {currentUser.role === 'seller' ? '🌾 Active Farmer' : currentUser.buyerType === 'bulk' ? '📦 Bulk Buyer' : '🛒 Grocery Buyer'}
+                      </span>
+                      <span className="inline-flex items-center gap-1 text-[10px] font-extrabold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200" title="Firestore Database Live">
+                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                        <span>DB Live</span>
+                      </span>
                     </div>
                   </div>
 

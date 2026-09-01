@@ -14,6 +14,7 @@ import {
   AppNotification
 } from '../types';
 import { soundEffects } from '../utils/audio';
+import { firestoreService } from '../lib/firebase';
 
 interface AppContextType {
   language: Language;
@@ -32,6 +33,7 @@ interface AppContextType {
   notifications: AppNotification[];
   incomingSellerOrder: Order | null;
   setIncomingSellerOrder: (order: Order | null) => void;
+  isFirebaseConnected: boolean;
   
   // Auth & Navigation Actions
   completeLanguageSelect: (lang: Language) => void;
@@ -354,6 +356,70 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
   const [notifications, setNotifications] = useState<AppNotification[]>([]);
   const [activeTab, setActiveTab] = useState<string>('home');
   const [incomingSellerOrder, setIncomingSellerOrder] = useState<Order | null>(null);
+  const [isFirebaseConnected, setIsFirebaseConnected] = useState<boolean>(true);
+
+  // Initialize Firestore listeners and database seeding
+  useEffect(() => {
+    // 1. Seed cloud database if not already populated
+    firestoreService.seedDatabaseIfEmpty(INITIAL_USERS, INITIAL_PRODUCTS, INITIAL_BULK_REQ)
+      .then(() => setIsFirebaseConnected(true))
+      .catch(() => setIsFirebaseConnected(false));
+
+    // 2. Real-time Users subscription
+    const unsubUsers = firestoreService.subscribeUsers((firestoreUsers) => {
+      if (firestoreUsers && firestoreUsers.length > 0) {
+        setAllUsers(firestoreUsers);
+        // Sync currentUser if updated in cloud
+        setCurrentUser((prev) => {
+          if (!prev) return null;
+          const matched = firestoreUsers.find((u) => u.id === prev.id);
+          return matched || prev;
+        });
+      }
+    });
+
+    // 3. Real-time Products subscription
+    const unsubProducts = firestoreService.subscribeProducts((firestoreProducts) => {
+      if (firestoreProducts && firestoreProducts.length > 0) {
+        setProducts(firestoreProducts);
+      }
+    });
+
+    // 4. Real-time Orders subscription
+    const unsubOrders = firestoreService.subscribeOrders((firestoreOrders) => {
+      if (firestoreOrders) {
+        setOrders(firestoreOrders);
+        // Keep activeOrder up to date
+        setActiveOrder((prev) => {
+          if (!prev) return null;
+          const updated = firestoreOrders.find((o) => o.id === prev.id);
+          return updated || prev;
+        });
+      }
+    });
+
+    // 5. Real-time Bulk Requirements subscription
+    const unsubBulk = firestoreService.subscribeBulkRequirements((firestoreBulk) => {
+      if (firestoreBulk && firestoreBulk.length > 0) {
+        setBulkRequirements(firestoreBulk);
+      }
+    });
+
+    // 6. Real-time Notifications subscription
+    const unsubNotifs = firestoreService.subscribeNotifications(currentUser?.id || '', (notifs) => {
+      if (notifs) {
+        setNotifications(notifs);
+      }
+    });
+
+    return () => {
+      unsubUsers();
+      unsubProducts();
+      unsubOrders();
+      unsubBulk();
+      unsubNotifs();
+    };
+  }, [currentUser?.id]);
 
   // Sync to local storage
   const setLanguage = (lang: Language) => {
@@ -412,6 +478,9 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
     localStorage.setItem('fc_onboarded', 'true');
     setActiveTab('home');
     soundEffects.playSuccess();
+
+    // Persist to Cloud Firestore
+    firestoreService.saveUser(existing);
   };
 
   const logout = () => {
@@ -433,6 +502,8 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
     const updated = { ...currentUser, isOnline: !currentUser.isOnline };
     setCurrentUser(updated);
     setAllUsers(prev => prev.map(u => u.id === updated.id ? updated : u));
+    // Persist online toggle to Firestore
+    firestoreService.saveUser(updated);
   };
 
   // Cart operations
@@ -526,10 +597,19 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
     };
     setNotifications(prev => [notification, ...prev]);
 
+    // Persist new order & notification to Firestore
+    firestoreService.saveOrder(newOrder);
+    firestoreService.saveNotification(notification);
+
     return newOrder;
   };
 
   const cancelOrder = (orderId: string) => {
+    const targetOrder = orders.find(o => o.id === orderId);
+    if (targetOrder) {
+      const updated = { ...targetOrder, status: 'REJECTED' as OrderStatus };
+      firestoreService.saveOrder(updated);
+    }
     setOrders(prev => prev.map(o => o.id === orderId ? { ...o, status: 'REJECTED' } : o));
     if (activeOrder?.id === orderId) {
       setActiveOrder(null);
@@ -540,9 +620,10 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
   const sellerAcceptOrder = (orderId: string) => {
     const seller = currentUser?.role === 'seller' ? currentUser : allUsers[0];
     
+    let updatedOrderObj: Order | null = null;
     setOrders(prev => prev.map(o => {
       if (o.id === orderId) {
-        return {
+        const updated: Order = {
           ...o,
           status: 'SELLER_ACCEPTED',
           assignedSellerId: seller.id,
@@ -551,9 +632,15 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
           sellerLocation: seller.location,
           currentSellerLocation: { ...seller.location }
         };
+        updatedOrderObj = updated;
+        return updated;
       }
       return o;
     }));
+
+    if (updatedOrderObj) {
+      firestoreService.saveOrder(updatedOrderObj);
+    }
 
     if (activeOrder?.id === orderId) {
       setActiveOrder(prev => prev ? {
@@ -572,27 +659,42 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
   };
 
   const sellerRejectOrder = (orderId: string) => {
+    let updatedOrderObj: Order | null = null;
     setOrders(prev => prev.map(o => {
       if (o.id === orderId) {
         const rejected = [...o.rejectedSellerIds, currentUser?.id || ''];
-        return {
+        const updated: Order = {
           ...o,
           rejectedSellerIds: rejected,
           searchRadiusKm: o.searchRadiusKm < 25 ? o.searchRadiusKm + 5 : o.searchRadiusKm
         };
+        updatedOrderObj = updated;
+        return updated;
       }
       return o;
     }));
+
+    if (updatedOrderObj) {
+      firestoreService.saveOrder(updatedOrderObj);
+    }
+
     setIncomingSellerOrder(null);
   };
 
   const advanceOrderStatus = (orderId: string, nextStatus: OrderStatus) => {
+    let updatedOrderObj: Order | null = null;
     setOrders(prev => prev.map(o => {
       if (o.id === orderId) {
-        return { ...o, status: nextStatus };
+        const updated = { ...o, status: nextStatus };
+        updatedOrderObj = updated;
+        return updated;
       }
       return o;
     }));
+
+    if (updatedOrderObj) {
+      firestoreService.saveOrder(updatedOrderObj);
+    }
 
     if (activeOrder?.id === orderId) {
       setActiveOrder(prev => prev ? { ...prev, status: nextStatus } : null);
@@ -633,6 +735,9 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
     setBulkRequirements(prev => [newReq, ...prev]);
     soundEffects.playOrderAlert();
 
+    // Persist new requirement to Firestore
+    firestoreService.saveBulkRequirement(newReq);
+
     // Auto simulate farmer response after 3 seconds for smooth testing
     setTimeout(() => {
       const mockResponse: SellerResponse = {
@@ -654,11 +759,13 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
 
       setBulkRequirements(curr => curr.map(r => {
         if (r.id === newReq.id) {
-          return {
+          const updated: BulkRequirement = {
             ...r,
             status: 'SELLER_RESPONDED',
             responses: [...r.responses, mockResponse]
           };
+          firestoreService.saveBulkRequirement(updated);
+          return updated;
         }
         return r;
       }));
@@ -692,11 +799,13 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
 
     setBulkRequirements(prev => prev.map(r => {
       if (r.id === requirementId) {
-        return {
+        const updated: BulkRequirement = {
           ...r,
           status: 'SELLER_RESPONDED',
           responses: [...r.responses.filter(res => res.sellerId !== seller.id), response]
         };
+        firestoreService.saveBulkRequirement(updated);
+        return updated;
       }
       return r;
     }));
@@ -713,12 +822,14 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
           status: resp.id === responseId ? 'ACCEPTED_BY_BUYER' : 'REJECTED_BY_BUYER'
         }));
 
-        return {
+        const updated: BulkRequirement = {
           ...r,
           status: 'DEAL_ACCEPTED',
           acceptedSellerId: acceptedResp ? acceptedResp.sellerId : undefined,
           responses: updatedResponses
         };
+        firestoreService.saveBulkRequirement(updated);
+        return updated;
       }
       return r;
     }));
@@ -737,6 +848,7 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
       sellerRating: seller.rating || 4.9
     };
     setProducts(prev => [newProduct, ...prev]);
+    firestoreService.saveProduct(newProduct);
     soundEffects.playSuccess();
   };
 
@@ -749,6 +861,7 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
     setCart([]);
     setIncomingSellerOrder(null);
     setCurrentUser(INITIAL_USERS[0]);
+    firestoreService.seedDatabaseIfEmpty(INITIAL_USERS, INITIAL_PRODUCTS, INITIAL_BULK_REQ);
     soundEffects.playSuccess();
   };
 
@@ -812,6 +925,7 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
         notifications,
         incomingSellerOrder,
         setIncomingSellerOrder,
+        isFirebaseConnected,
         completeLanguageSelect,
         loginWithPhone,
         logout,

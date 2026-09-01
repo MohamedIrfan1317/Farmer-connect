@@ -3,6 +3,7 @@ import { Globe, Bell, User, LogOut, Sparkles, Check, ChevronDown } from 'lucide-
 import { useApp } from '../../context/AppContext';
 import { translations } from '../../i18n/translations';
 import { Language } from '../../types';
+import { GlobalSearchBar } from './GlobalSearchBar';
 
 export const Header: React.FC = () => {
   const {
@@ -29,24 +30,24 @@ export const Header: React.FC = () => {
   ];
 
   return (
-    <header className="sticky top-0 z-40 bg-[#F9FAF8]/90 backdrop-blur-md border-b border-[#E5E9E1] transition-all">
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+    <header className="sticky top-0 z-40 bg-[#F9FAF8]/95 backdrop-blur-md border-b border-[#E5E9E1] transition-all">
+      <div className="max-w-5xl mx-auto px-3 sm:px-6 h-16 flex items-center justify-between gap-2 sm:gap-4">
         
         {/* Brand Logo & Tagline */}
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-2.5 sm:gap-3 shrink-0">
           <div className="w-10 h-10 rounded-2xl bg-[#1A2E1A] flex items-center justify-center text-white shadow-sm font-bold text-xl ring-1 ring-[#1A2E1A]/10">
             🌾
           </div>
           <div>
             <div className="flex items-center gap-1.5">
-              <span className="font-extrabold text-lg sm:text-xl text-[#1A2E1A] tracking-tight">
+              <span className="font-extrabold text-base sm:text-xl text-[#1A2E1A] tracking-tight">
                 {t.appName}
               </span>
-              <span className="text-[10px] uppercase font-extrabold tracking-wider px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-900 border border-emerald-200/80">
+              <span className="text-[9px] sm:text-[10px] uppercase font-extrabold tracking-wider px-1.5 sm:px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-900 border border-emerald-200/80 hidden xs:inline-block">
                 Direct
               </span>
             </div>
-            <p className="text-[11px] text-stone-500 font-medium hidden sm:block truncate max-w-xs">
+            <p className="text-[10px] sm:text-[11px] text-stone-500 font-medium hidden md:block truncate max-w-xs">
               {currentUser?.role === 'seller' 
                 ? (language === 'ta' ? 'விவசாயி நேரடி சந்தை' : language === 'hi' ? 'किसान प्रत्यक्ष बाज़ार' : 'Farmer Direct Marketplace')
                 : (language === 'ta' ? 'தோட்டத்து நேரடி பசுமை' : language === 'hi' ? 'खेत से सीधा ताज़ा' : 'Farm Direct to Consumer')}
@@ -54,8 +55,13 @@ export const Header: React.FC = () => {
           </div>
         </div>
 
+        {/* Global Marketplace Search Bar */}
+        <div className="flex-1 max-w-xs sm:max-w-sm md:max-w-md mx-1 sm:mx-2">
+          <GlobalSearchBar />
+        </div>
+
         {/* Action Controls */}
-        <div className="flex items-center gap-2 sm:gap-2.5">
+        <div className="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
           
           {/* Quick Demo Broadcast Button */}
           {currentUser?.role === 'seller' && (

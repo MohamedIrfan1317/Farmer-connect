@@ -136,6 +136,19 @@ export interface Translations {
   call: string;
   privacyBadge: string;
   directFromFarm: string;
+  
+  // Global Search
+  searchPlaceholderGlobal: string;
+  searchResults: string;
+  searchAll: string;
+  searchProducts: string;
+  searchFarms: string;
+  searchDeals: string;
+  noResultsFound: string;
+  trendingSearches: string;
+  quickAdd: string;
+  viewDeal: string;
+  viewFarm: string;
 }
 
 export const translations: Record<Language, Translations> = {
@@ -266,7 +279,20 @@ export const translations: Record<Language, Translations> = {
     save: "Save",
     call: "Call",
     privacyBadge: "🔒 Privacy Protected",
-    directFromFarm: "Direct Farm Fresh"
+    directFromFarm: "Direct Farm Fresh",
+
+    // Global Search
+    searchPlaceholderGlobal: "Search products, farms, active deals...",
+    searchResults: "Search Results",
+    searchAll: "All",
+    searchProducts: "Products",
+    searchFarms: "Farms & Farmers",
+    searchDeals: "Active Deals",
+    noResultsFound: "No matching items found",
+    trendingSearches: "Popular Searches",
+    quickAdd: "Add to Cart",
+    viewDeal: "View Deal",
+    viewFarm: "View Farm"
   },
   ta: {
     appName: "ஃபார்மர்கனெக்ட்",
@@ -395,7 +421,20 @@ export const translations: Record<Language, Translations> = {
     save: "சேமி",
     call: "அழைக்க",
     privacyBadge: "🔒 பாதுகாப்பான தனியுரிமை",
-    directFromFarm: "தோட்டத்து நேரடி பசுமை"
+    directFromFarm: "தோட்டத்து நேரடி பசுமை",
+
+    // Global Search
+    searchPlaceholderGlobal: "பொருட்கள், பண்ணைகள், டீல்கள் தேடுக...",
+    searchResults: "தேடல் முடிவுகள்",
+    searchAll: "அனைத்தும்",
+    searchProducts: "விளைபொருட்கள்",
+    searchFarms: "பண்ணைகள் & விவசாயிகள்",
+    searchDeals: "மொத்த டீல்கள்",
+    noResultsFound: "பொருந்தும் முடிவுகள் எதுவும் இல்லை",
+    trendingSearches: "பிரபலமான தேடல்கள்",
+    quickAdd: "கூடையில் சேர்",
+    viewDeal: "டீலைப் பார்",
+    viewFarm: "பண்ணையைப் பார்"
   },
   hi: {
     appName: "फार्मरकनेक्ट",
@@ -524,6 +563,19 @@ export const translations: Record<Language, Translations> = {
     save: "सहेजें",
     call: "कॉल करें",
     privacyBadge: "🔒 सुरक्षित गोपनीयता",
-    directFromFarm: "खेत से सीधा ताज़ा"
+    directFromFarm: "खेत से सीधा ताज़ा",
+
+    // Global Search
+    searchPlaceholderGlobal: "उत्पाद, खेत, सक्रिय डील खोजें...",
+    searchResults: "खोज परिणाम",
+    searchAll: "सभी",
+    searchProducts: "उत्पाद",
+    searchFarms: "खेत और किसान",
+    searchDeals: "थोक डील",
+    noResultsFound: "कोई परिणाम नहीं मिला",
+    trendingSearches: "लोकप्रिय खोज",
+    quickAdd: "कार्ट में जोड़ें",
+    viewDeal: "डील देखें",
+    viewFarm: "खेत देखें"
   }
 };

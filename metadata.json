@@ -1,0 +1,10 @@
+{
+  "name": "FarmerConnect",
+  "description": "Simple, direct, and transparent marketplace connecting farmers and buyers with real-time order dispatch, live tracking, and bulk negotiation.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

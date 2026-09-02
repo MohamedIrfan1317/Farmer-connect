@@ -51,8 +51,8 @@ export const LIVE_MANDI_SEARCH_BENCHMARKS: MandiSearchItem[] = [
   {
     id: 'mandi_tm',
     crop: 'Country Tomato',
-    cropTa: 'à®¨à®¾à®Ÿà¯à®Ÿà¯ à®¤à®•à¯à®•à®¾à®³à®¿',
-    cropHi: 'à¤¦à¥‡à¤¸à¥€ à¤Ÿà¤®à¤¾à¤Ÿà¤°',
+    cropTa: 'நாட்டு தக்காளி',
+    cropHi: 'देसी टमाटर',
     mandiPrice: 18,
     farmerGatePrice: 24,
     consumerDirectPrice: 28,
@@ -63,8 +63,8 @@ export const LIVE_MANDI_SEARCH_BENCHMARKS: MandiSearchItem[] = [
   {
     id: 'mandi_onn',
     crop: 'Red Bellary Onion',
-    cropTa: 'à®šà®¿à®µà®ªà¯à®ªà¯ à®µà¯†à®™à¯à®•à®¾à®¯à®®à¯',
-    cropHi: 'à¤²à¤¾à¤² à¤ªà¥à¤¯à¤¾à¤œ',
+    cropTa: 'சிவப்பு வெங்காயம்',
+    cropHi: 'लाल प्याज',
     mandiPrice: 28,
     farmerGatePrice: 35,
     consumerDirectPrice: 40,
@@ -75,8 +75,8 @@ export const LIVE_MANDI_SEARCH_BENCHMARKS: MandiSearchItem[] = [
   {
     id: 'mandi_pad',
     crop: 'Bhavani Ponni Raw Paddy',
-    cropTa: 'à®ªà®µà®¾à®©à®¿ à®ªà¯Šà®©à¯à®©à®¿ à®ªà®šà¯à®šà¯ˆ à®¨à¯†à®²à¯',
-    cropHi: 'à¤­à¤µà¤¾à¤¨à¥€ à¤ªà¥‹à¤¨à¥à¤¨à¥€ à¤•à¤šà¥à¤šà¤¾ à¤§à¤¾à¤¨',
+    cropTa: 'பவானி பொன்னி பச்சை நெல்',
+    cropHi: 'भवानी पोन्नी कच्चा धान',
     mandiPrice: 1320,
     farmerGatePrice: 1450,
     consumerDirectPrice: 1550,
@@ -87,8 +87,8 @@ export const LIVE_MANDI_SEARCH_BENCHMARKS: MandiSearchItem[] = [
   {
     id: 'mandi_ric',
     crop: 'Deluxe Milled Ponni Rice',
-    cropTa: 'à®…à®°à¯ˆà®¤à¯à®¤ à®ªà¯Šà®©à¯à®©à®¿ à®…à®°à®¿à®šà®¿',
-    cropHi: 'à¤ªà¥‰à¤²à¤¿à¤¶ à¤ªà¥‹à¤¨à¥à¤¨à¥€ à¤šà¤¾à¤µà¤²',
+    cropTa: 'அரைத்த பொன்னி அரிசி',
+    cropHi: 'पॉलिश पोन्नी चावल',
     mandiPrice: 52,
     farmerGatePrice: 58,
     consumerDirectPrice: 65,
@@ -99,8 +99,8 @@ export const LIVE_MANDI_SEARCH_BENCHMARKS: MandiSearchItem[] = [
   {
     id: 'mandi_wht',
     crop: 'Sharbati Raw Golden Wheat',
-    cropTa: 'à®šà®°à¯à®ªà®¤à®¿ à®®à¯‚à®² à®•à¯‹à®¤à¯à®®à¯ˆ',
-    cropHi: 'à¤¶à¤°à¤¬à¤¤à¥€ à¤•à¤šà¥à¤šà¤¾ à¤—à¥‡à¤¹à¥‚à¤‚',
+    cropTa: 'சர்பதி மூல கோதுமை',
+    cropHi: 'शरबती कच्चा गेहूं',
     mandiPrice: 1480,
     farmerGatePrice: 1600,
     consumerDirectPrice: 1720,
@@ -111,8 +111,8 @@ export const LIVE_MANDI_SEARCH_BENCHMARKS: MandiSearchItem[] = [
   {
     id: 'mandi_brj',
     crop: 'Green Round Brinjal',
-    cropTa: 'à®ªà®šà¯à®šà¯ˆ à®•à®¤à¯à®¤à®°à®¿à®•à¯à®•à®¾à®¯à¯',
-    cropHi: 'à¤¹à¤°à¤¾ à¤—à¥‹à¤² à¤¬à¥ˆà¤‚à¤—à¤¨',
+    cropTa: 'பச்சை கத்தரிக்காய்',
+    cropHi: 'हरा गोल बैंगन',
     mandiPrice: 22,
     farmerGatePrice: 28,
     consumerDirectPrice: 32,
@@ -123,8 +123,8 @@ export const LIVE_MANDI_SEARCH_BENCHMARKS: MandiSearchItem[] = [
   {
     id: 'mandi_ban',
     crop: 'Grand Naine Robusta Banana',
-    cropTa: 'à®•à®¿à®°à®¾à®£à¯à®Ÿà¯ à®¨à¯ˆà®©à¯ à®µà®¾à®´à¯ˆ',
-    cropHi: 'à¤°à¥‹à¤¬à¤¸à¥à¤Ÿà¤¾ à¤•à¥‡à¤²à¤¾',
+    cropTa: 'கிராண்ட் நைன் வாழை',
+    cropHi: 'रोबस्टा केला',
     mandiPrice: 25,
     farmerGatePrice: 32,
     consumerDirectPrice: 38,
@@ -241,8 +241,8 @@ export class SearchEngineService {
         product.quality,
         product.crateId || '',
         product.coldRoomId || '',
-        product.organic ? 'organic à®‡à®¯à®±à¯à®•à¯ˆ à¤œà¥ˆà¤µà¤¿à¤•' : '',
-        product.storageRequired ? 'cold storage à®•à¯à®³à®¿à®°à¯ à®…à®±à¯ˆ' : '',
+        product.organic ? 'organic இயற்கை जैविक' : '',
+        product.storageRequired ? 'cold storage குளிர் அறை' : '',
       ]
         .join(' ')
         .toLowerCase();
@@ -349,4 +349,3 @@ export class SearchEngineService {
     };
   }
 }
-

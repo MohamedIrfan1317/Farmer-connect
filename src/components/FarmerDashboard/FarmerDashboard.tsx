@@ -82,7 +82,7 @@ export const FarmerDashboard: React.FC<FarmerDashboardProps> = ({
               </span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight">
-              {language === 'ta' ? 'à®µà®£à®•à¯à®•à®®à¯' : language === 'hi' ? 'à¤¨à¤®à¤¸à¥à¤¤à¥‡' : 'Welcome'}, {currentUser?.name || 'Muthusamy Gounder'}!
+              {language === 'ta' ? 'வணக்கம்' : language === 'hi' ? 'नमस्ते' : 'Welcome'}, {currentUser?.name || 'Muthusamy Gounder'}!
             </h2>
             <p className="text-xs sm:text-sm text-[#F2EFE6]/90 max-w-xl mt-1">
               Direct selling without commission. You keep 100% of your listed produce sales.
@@ -134,7 +134,7 @@ export const FarmerDashboard: React.FC<FarmerDashboardProps> = ({
 
           <div className="bg-white/10 backdrop-blur-xs p-3.5 rounded-2xl border border-white/15">
             <span className="text-[11px] text-[#F2EFE6] block font-medium">Total Direct Earnings</span>
-            <span className="text-2xl font-black text-white font-mono">â‚¹{totalEarnings.toLocaleString('en-IN')}</span>
+            <span className="text-2xl font-black text-white font-mono">₹{totalEarnings.toLocaleString('en-IN')}</span>
           </div>
 
           <div className="bg-white/10 backdrop-blur-xs p-3.5 rounded-2xl border border-white/15">
@@ -259,4 +259,3 @@ export const FarmerDashboard: React.FC<FarmerDashboardProps> = ({
     </div>
   );
 };
-

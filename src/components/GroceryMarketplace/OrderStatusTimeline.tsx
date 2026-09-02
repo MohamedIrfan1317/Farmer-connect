@@ -277,9 +277,9 @@ export const OrderStatusTimeline: React.FC<OrderStatusTimelineProps> = ({
         <div className="flex items-center justify-between text-[11px] font-semibold text-[#827D6B]">
           <span>
             {language === 'ta'
-              ? 'à®ªà®¯à®£ à®®à¯à®©à¯à®©à¯‡à®±à¯à®±à®®à¯'
+              ? 'பயண முன்னேற்றம்'
               : language === 'hi'
-              ? 'à¤¯à¤¾à¤¤à¥à¤°à¤¾ à¤ªà¥à¤°à¤—à¤¤à¤¿'
+              ? 'यात्रा प्रगति'
               : 'Lifecycle Completion'}
           </span>
           <span className="font-mono font-bold text-[#4A6741]">{progressPercent}%</span>
@@ -389,7 +389,7 @@ export const OrderStatusTimeline: React.FC<OrderStatusTimelineProps> = ({
                   {order.estimatedDeliveryTime}
                 </div>
                 <div className="text-[11px] text-[#827D6B] mt-0.5">
-                  ðŸ“ {order.distanceKm} km direct farm corridor
+                  📍 {order.distanceKm} km direct farm corridor
                 </div>
               </div>
             </div>
@@ -405,7 +405,7 @@ export const OrderStatusTimeline: React.FC<OrderStatusTimelineProps> = ({
                     {t.farmOriginLabel || 'Harvest Farm'}
                   </span>
                   <span className="font-bold text-[#2D3129]">{order.farmerName}</span>
-                  <span className="text-[11px] text-[#827D6B] block">ðŸ“ {order.farmerLocation}</span>
+                  <span className="text-[11px] text-[#827D6B] block">📍 {order.farmerLocation}</span>
                 </div>
               </div>
 
@@ -449,9 +449,9 @@ export const OrderStatusTimeline: React.FC<OrderStatusTimelineProps> = ({
           <div className="bg-white rounded-2xl border border-[#E6E2D3] p-4 sm:p-5 space-y-4">
             <h4 className="text-xs font-bold text-[#827D6B] uppercase tracking-wider">
               {language === 'ta'
-                ? 'à®®à¯à®´à¯à®®à¯ˆà®¯à®¾à®© à®¨à®¿à®•à®´à¯à®µà¯ à®µà®°à®²à®¾à®±à¯'
+                ? 'முழுமையான நிகழ்வு வரலாறு'
                 : language === 'hi'
-                ? 'à¤µà¤¿à¤¸à¥à¤¤à¥ƒà¤¤ à¤Ÿà¤¾à¤‡à¤®à¤²à¤¾à¤‡à¤¨ à¤²à¥‰à¤—'
+                ? 'विस्तृत टाइमलाइन लॉग'
                 : 'Detailed Timeline Event History'}
             </h4>
 
@@ -547,7 +547,7 @@ export const OrderStatusTimeline: React.FC<OrderStatusTimelineProps> = ({
                     <span>
                       {isAutoPlaying
                         ? language === 'ta'
-                          ? 'à®¨à®Ÿà¯ˆà®ªà¯†à®±à¯à®•à®¿à®±à®¤à¯...'
+                          ? 'நடைபெறுகிறது...'
                           : 'Simulating...'
                         : t.autoSimulateDelivery || 'Auto-Play Journey'}
                     </span>
@@ -559,9 +559,9 @@ export const OrderStatusTimeline: React.FC<OrderStatusTimelineProps> = ({
                     <CheckCircle2 className="w-4 h-4 text-[#4A6741]" />
                     <span>
                       {language === 'ta'
-                        ? 'à®†à®°à¯à®Ÿà®°à¯ à®µà¯†à®±à¯à®±à®¿à®•à®°à®®à®¾à®• à®Ÿà¯†à®²à®¿à®µà®°à®¿ à®šà¯†à®¯à¯à®¯à®ªà¯à®ªà®Ÿà¯à®Ÿà®¤à¯!'
+                        ? 'ஆர்டர் வெற்றிகரமாக டெலிவரி செய்யப்பட்டது!'
                         : language === 'hi'
-                        ? 'à¤‘à¤°à¥à¤¡à¤° à¤¸à¤«à¤²à¤¤à¤¾à¤ªà¥‚à¤°à¥à¤µà¤• à¤¡à¤¿à¤²à¥€à¤µà¤° à¤¹à¥à¤†!'
+                        ? 'ऑर्डर सफलतापूर्वक डिलीवर हुआ!'
                         : 'Order successfully delivered to your doorstep!'}
                     </span>
                   </span>
@@ -601,4 +601,3 @@ export const OrderStatusTimeline: React.FC<OrderStatusTimelineProps> = ({
     </div>
   );
 };
-

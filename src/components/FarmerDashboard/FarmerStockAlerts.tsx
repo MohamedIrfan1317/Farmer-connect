@@ -55,7 +55,7 @@ export const FarmerStockAlerts: React.FC<FarmerStockAlertsProps> = ({ alerts, la
         <div className="p-4 bg-[#E6F0E4] rounded-2xl border border-[#C5D9C1]">
           <div className="flex items-center gap-2 text-[#4A6741] text-xs font-bold mb-1">
             <span className="w-2.5 h-2.5 rounded-full bg-[#4A6741]"></span>
-            <span>{t.freshStatus} (0â€“3 Days)</span>
+            <span>{t.freshStatus} (0–3 Days)</span>
           </div>
           <p className="text-xs text-[#827D6B]">Optimal freshness, standard direct marketplace rate.</p>
         </div>
@@ -63,7 +63,7 @@ export const FarmerStockAlerts: React.FC<FarmerStockAlertsProps> = ({ alerts, la
         <div className="p-4 bg-[#F2EFE6] rounded-2xl border border-[#E6E2D3]">
           <div className="flex items-center gap-2 text-[#2D3129] text-xs font-bold mb-1">
             <span className="w-2.5 h-2.5 rounded-full bg-[#E9C46A]"></span>
-            <span>{t.warningStatus} (4â€“6 Days)</span>
+            <span>{t.warningStatus} (4–6 Days)</span>
           </div>
           <p className="text-xs text-[#827D6B]">Consider alternative bulk commercial buyers or 10% instant promo.</p>
         </div>
@@ -122,7 +122,7 @@ export const FarmerStockAlerts: React.FC<FarmerStockAlertsProps> = ({ alerts, la
                 <div className="my-3 text-xs text-[#2D3129] leading-relaxed">
                   <p>
                     {alert.remainingQuantity} {alert.unit} of {alert.productName} has remained unsold for{' '}
-                    {alert.daysUnsold} days. Consider offering a {alert.recommendedDiscountPercent}% clearance discount (â‚¹
+                    {alert.daysUnsold} days. Consider offering a {alert.recommendedDiscountPercent}% clearance discount (₹
                     {alert.recommendedTargetPrice}/{alert.unit}) to move stock before quality degrades.
                   </p>
 
@@ -161,7 +161,7 @@ export const FarmerStockAlerts: React.FC<FarmerStockAlertsProps> = ({ alerts, la
                           <div>
                             <div className="text-xs font-bold text-[#2D3129]">{buyer.name}</div>
                             <div className="text-[11px] text-[#827D6B]">
-                              {buyer.type} â€¢ {buyer.distanceKm} km ({buyer.location})
+                              {buyer.type} • {buyer.distanceKm} km ({buyer.location})
                             </div>
                           </div>
 
@@ -186,9 +186,9 @@ export const FarmerStockAlerts: React.FC<FarmerStockAlertsProps> = ({ alerts, la
                 {/* Apply Recommended Price Button */}
                 <div className="mt-4 pt-3 border-t border-[#E6E2D3] flex items-center justify-between flex-wrap gap-2">
                   <div className="text-xs text-[#827D6B]">
-                    Current: <span className="line-through">â‚¹{alert.currentPrice}/{alert.unit}</span> â†’ Target:{' '}
+                    Current: <span className="line-through">₹{alert.currentPrice}/{alert.unit}</span> → Target:{' '}
                     <strong className="text-[#4A6741] font-bold text-sm">
-                      â‚¹{alert.recommendedTargetPrice}/{alert.unit}
+                      ₹{alert.recommendedTargetPrice}/{alert.unit}
                     </strong>
                   </div>
 
@@ -198,7 +198,7 @@ export const FarmerStockAlerts: React.FC<FarmerStockAlertsProps> = ({ alerts, la
                   >
                     <TrendingDown className="w-3.5 h-3.5" />
                     <span>
-                      {appliedDiscounts[alert.productId] ? 'Updated to â‚¹' + alert.recommendedTargetPrice : 'Apply Fast-Clearance Price'}
+                      {appliedDiscounts[alert.productId] ? 'Updated to ₹' + alert.recommendedTargetPrice : 'Apply Fast-Clearance Price'}
                     </span>
                   </button>
                 </div>
@@ -210,4 +210,3 @@ export const FarmerStockAlerts: React.FC<FarmerStockAlertsProps> = ({ alerts, la
     </div>
   );
 };
-

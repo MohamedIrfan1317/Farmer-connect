@@ -32,13 +32,13 @@ interface ListProduceModalProps {
 }
 
 const PRODUCE_PRESETS = [
-  { name: 'Country Tomatoes (à®¨à®¾à®Ÿà¯à®Ÿà¯ à®¤à®•à¯à®•à®¾à®³à®¿)', category: 'VEGETABLE' as ProductCategory, unit: 'kg' as QuantityUnit, price: 24, img: 'https://images.unsplash.com/photo-1592924357228-91a4daadcfea?w=500&auto=format&fit=crop&q=80' },
-  { name: 'Bhavani Ponni Raw Paddy (à®ªà®µà®¾à®©à®¿ à®ªà¯Šà®©à¯à®©à®¿ à®¨à¯†à®²à¯)', category: 'PADDY' as ProductCategory, unit: 'bag' as QuantityUnit, price: 1450, img: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?w=500&auto=format&fit=crop&q=80' },
-  { name: 'Sharbati Raw Wheat (à®•à¯‹à®¤à¯à®®à¯ˆ)', category: 'WHEAT' as ProductCategory, unit: 'bag' as QuantityUnit, price: 1600, img: 'https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=500&auto=format&fit=crop&q=80' },
-  { name: 'Red Bellary Onion (à®µà¯†à®™à¯à®•à®¾à®¯à®®à¯)', category: 'VEGETABLE' as ProductCategory, unit: 'kg' as QuantityUnit, price: 32, img: 'https://images.unsplash.com/photo-1618512496248-a07fe83aa8cb?w=500&auto=format&fit=crop&q=80' },
-  { name: 'Green Round Brinjal (à®•à®¤à¯à®¤à®°à®¿à®•à¯à®•à®¾à®¯à¯)', category: 'VEGETABLE' as ProductCategory, unit: 'kg' as QuantityUnit, price: 28, img: 'https://images.unsplash.com/photo-1615485290382-441e4d049cb5?w=500&auto=format&fit=crop&q=80' },
-  { name: 'Fresh Cavendish Banana (à®µà®¾à®´à¯ˆà®ªà¯à®ªà®´à®®à¯)', category: 'FRUIT' as ProductCategory, unit: 'bag' as QuantityUnit, price: 420, img: 'https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=500&auto=format&fit=crop&q=80' },
-  { name: 'Fresh Jyoti Potato (à®‰à®°à¯à®³à¯ˆà®•à¯à®•à®¿à®´à®™à¯à®•à¯)', category: 'VEGETABLE' as ProductCategory, unit: 'kg' as QuantityUnit, price: 18, img: 'https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=500&auto=format&fit=crop&q=80' },
+  { name: 'Country Tomatoes (நாட்டு தக்காளி)', category: 'VEGETABLE' as ProductCategory, unit: 'kg' as QuantityUnit, price: 24, img: 'https://images.unsplash.com/photo-1592924357228-91a4daadcfea?w=500&auto=format&fit=crop&q=80' },
+  { name: 'Bhavani Ponni Raw Paddy (பவானி பொன்னி நெல்)', category: 'PADDY' as ProductCategory, unit: 'bag' as QuantityUnit, price: 1450, img: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?w=500&auto=format&fit=crop&q=80' },
+  { name: 'Sharbati Raw Wheat (கோதுமை)', category: 'WHEAT' as ProductCategory, unit: 'bag' as QuantityUnit, price: 1600, img: 'https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=500&auto=format&fit=crop&q=80' },
+  { name: 'Red Bellary Onion (வெங்காயம்)', category: 'VEGETABLE' as ProductCategory, unit: 'kg' as QuantityUnit, price: 32, img: 'https://images.unsplash.com/photo-1618512496248-a07fe83aa8cb?w=500&auto=format&fit=crop&q=80' },
+  { name: 'Green Round Brinjal (கத்தரிக்காய்)', category: 'VEGETABLE' as ProductCategory, unit: 'kg' as QuantityUnit, price: 28, img: 'https://images.unsplash.com/photo-1615485290382-441e4d049cb5?w=500&auto=format&fit=crop&q=80' },
+  { name: 'Fresh Cavendish Banana (வாழைப்பழம்)', category: 'FRUIT' as ProductCategory, unit: 'bag' as QuantityUnit, price: 420, img: 'https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=500&auto=format&fit=crop&q=80' },
+  { name: 'Fresh Jyoti Potato (உருளைக்கிழங்கு)', category: 'VEGETABLE' as ProductCategory, unit: 'kg' as QuantityUnit, price: 18, img: 'https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=500&auto=format&fit=crop&q=80' },
 ];
 
 export const ListProduceModal: React.FC<ListProduceModalProps> = ({
@@ -51,7 +51,7 @@ export const ListProduceModal: React.FC<ListProduceModalProps> = ({
   const currentUser = storageService.getCurrentUser();
 
   const [category, setCategory] = useState<ProductCategory>('VEGETABLE');
-  const [name, setName] = useState('Country Tomatoes (à®¨à®¾à®Ÿà¯à®Ÿà¯ à®¤à®•à¯à®•à®¾à®³à®¿)');
+  const [name, setName] = useState('Country Tomatoes (நாட்டு தக்காளி)');
   const [quantity, setQuantity] = useState<number>(100);
   const [unit, setUnit] = useState<QuantityUnit>('kg');
   const [quality, setQuality] = useState<QualityGrade>('Grade A');
@@ -221,10 +221,10 @@ export const ListProduceModal: React.FC<ListProduceModalProps> = ({
           {/* Strict Eligibility Badge Notification */}
           {isGrainStrict && (
             <div className="p-3 bg-amber-50 border border-amber-300 rounded-2xl flex items-start gap-2.5 text-xs text-amber-950">
-              <span className="text-base">ðŸ›¡ï¸</span>
+              <span className="text-base">🛡️</span>
               <div>
                 <strong className="font-bold text-amber-900">
-                  Strict Rule: Automatically Assigned to â€œ{t.groceryOnlyBadge}â€
+                  Strict Rule: Automatically Assigned to “{t.groceryOnlyBadge}”
                 </strong>
                 <p className="mt-0.5 text-stone-600">
                   Raw paddy and raw wheat are reserved exclusively for individual grocery customers and cannot be accessed by commercial bulk buyers.
@@ -338,7 +338,7 @@ export const ListProduceModal: React.FC<ListProduceModalProps> = ({
 
             <div className="flex items-center gap-3">
               <div className="relative w-40">
-                <span className="absolute left-3.5 top-2.5 text-stone-500 font-bold text-base">â‚¹</span>
+                <span className="absolute left-3.5 top-2.5 text-stone-500 font-bold text-base">₹</span>
                 <input
                   type="number"
                   min={1}
@@ -351,10 +351,10 @@ export const ListProduceModal: React.FC<ListProduceModalProps> = ({
 
               <div className="text-xs text-emerald-900 leading-tight">
                 <div>
-                  Suggested Range: <strong>â‚¹{priceGuidance.suggestedMinPrice} â€“ â‚¹{priceGuidance.suggestedMaxPrice}</strong> /{unit}
+                  Suggested Range: <strong>₹{priceGuidance.suggestedMinPrice} – ₹{priceGuidance.suggestedMaxPrice}</strong> /{unit}
                 </div>
                 <div className="text-[11px] text-emerald-700 mt-0.5">
-                  Platform Avg: â‚¹{priceGuidance.platformAvgPrice} | Mandi Base: â‚¹{priceGuidance.mandiBaselinePrice} (+{priceGuidance.farmerProfitBenefitPercent}% gain)
+                  Platform Avg: ₹{priceGuidance.platformAvgPrice} | Mandi Base: ₹{priceGuidance.mandiBaselinePrice} (+{priceGuidance.farmerProfitBenefitPercent}% gain)
                 </div>
               </div>
             </div>
@@ -401,8 +401,8 @@ export const ListProduceModal: React.FC<ListProduceModalProps> = ({
                   onChange={(e) => setSelectedColdRoomId(e.target.value)}
                   className="px-3 py-1.5 bg-white border border-stone-300 rounded-xl font-medium"
                 >
-                  <option value="CR_COIMB_01">Thondamuthur FPO Solar Hub (4.5Â°C, 8.6 MT free)</option>
-                  <option value="CR_VARANASI_01">Kashi Agro Solar Cold Chain Hub (3.8Â°C, 10.2 MT free)</option>
+                  <option value="CR_COIMB_01">Thondamuthur FPO Solar Hub (4.5°C, 8.6 MT free)</option>
+                  <option value="CR_VARANASI_01">Kashi Agro Solar Cold Chain Hub (3.8°C, 10.2 MT free)</option>
                 </select>
               </div>
             )}
@@ -457,4 +457,3 @@ export const ListProduceModal: React.FC<ListProduceModalProps> = ({
     </div>
   );
 };
-

@@ -44,9 +44,9 @@ export const LoggedOutView: React.FC<LoggedOutViewProps> = ({
             <Sparkles className="w-3.5 h-3.5 text-[#F2EFE6]" />
             <span>
               {language === 'ta'
-                ? 'à®¨à¯‡à®°à®Ÿà®¿ à®µà®¿à®µà®šà®¾à®¯à®®à¯ & à®•à¯Šà®³à¯à®®à¯à®¤à®²à¯ à®¤à®³à®®à¯'
+                ? 'நேரடி விவசாயம் & கொள்முதல் தளம்'
                 : language === 'hi'
-                ? 'à¤ªà¥à¤°à¤¤à¥à¤¯à¤•à¥à¤· à¤•à¥ƒà¤·à¤¿ à¤à¤µà¤‚ à¤–à¤°à¥€à¤¦ à¤®à¤‚à¤š'
+                ? 'प्रत्यक्ष कृषि एवं खरीद मंच'
                 : 'Direct Farm-to-Consumer & Bulk Procurement'}
             </span>
           </div>
@@ -76,9 +76,9 @@ export const LoggedOutView: React.FC<LoggedOutViewProps> = ({
               <Search className="w-4 h-4" />
               <span>
                 {language === 'ta'
-                  ? 'à®µà®¿à®³à¯ˆà®ªà¯Šà®°à¯à®Ÿà¯à®•à®³à¯ˆ à®¤à¯‡à®Ÿà®µà¯à®®à¯'
+                  ? 'விளைபொருட்களை தேடவும்'
                   : language === 'hi'
-                  ? 'à¤«à¤¸à¤²à¥‡à¤‚ à¤–à¥‹à¤œà¥‡à¤‚'
+                  ? 'फसलें खोजें'
                   : 'Search All Crops'}
               </span>
             </button>
@@ -97,16 +97,16 @@ export const LoggedOutView: React.FC<LoggedOutViewProps> = ({
           <div>
             <h2 className="text-lg sm:text-xl font-bold text-[#2D3129]">
               {language === 'ta'
-                ? 'à®’à®°à¯ à®®à®¾à®¤à®¿à®°à®¿ à®ªà®¯à®©à®°à®¾à®• à®‰à®Ÿà®©à®Ÿà®¿à®¯à®¾à®• à®¨à¯à®´à¯ˆà®¯à¯à®™à¯à®•à®³à¯'
+                ? 'ஒரு மாதிரி பயனராக உடனடியாக நுழையுங்கள்'
                 : language === 'hi'
-                ? 'à¤¤à¥à¤°à¤‚à¤¤ à¤¡à¥‡à¤®à¥‹ à¤­à¥‚à¤®à¤¿à¤•à¤¾ à¤šà¥à¤¨à¥‡à¤‚'
+                ? 'तुरंत डेमो भूमिका चुनें'
                 : 'Or Instant 1-Click Demo Persona Sign In'}
             </h2>
             <p className="text-xs text-[#827D6B]">
               {language === 'ta'
-                ? 'à®Žà®¨à¯à®¤ à®ªà¯‹à®°à¯à®Ÿà¯à®Ÿà®²à¯ˆà®¯à¯à®®à¯ à®‰à®Ÿà®©à®Ÿà®¿à®¯à®¾à®• à®šà¯‹à®¤à®¿à®•à¯à®• à®•à¯€à®´à¯‡ à®‰à®³à¯à®³ à®…à®Ÿà¯à®Ÿà¯ˆà®¯à¯ˆ à®¤à¯‡à®°à¯à®µà¯ à®šà¯†à®¯à¯à®¯à®µà¯à®®à¯'
+                ? 'எந்த போர்ட்டலையும் உடனடியாக சோதிக்க கீழே உள்ள அட்டையை தேர்வு செய்யவும்'
                 : language === 'hi'
-                ? 'à¤•à¤¿à¤¸à¥€ à¤­à¥€ à¤ªà¥‹à¤°à¥à¤Ÿà¤² à¤•à¤¾ à¤ªà¤°à¥€à¤•à¥à¤·à¤£ à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤¨à¥€à¤šà¥‡ à¤•à¤¾à¤°à¥à¤¡ à¤šà¥à¤¨à¥‡à¤‚'
+                ? 'किसी भी पोर्टल का परीक्षण करने के लिए नीचे कार्ड चुनें'
                 : 'Click any role below to explore its specialized features, views, and workflows.'}
             </p>
           </div>
@@ -224,16 +224,16 @@ export const LoggedOutView: React.FC<LoggedOutViewProps> = ({
           <div>
             <h4 className="text-xs font-bold text-[#2D3129]">
               {language === 'ta'
-                ? 'QR à®•à¯à®±à®¿à®¯à¯€à®Ÿà¯à®Ÿà¯à®Ÿà®©à¯ à®µà®¿à®µà®šà®¾à®¯ à®¤à®Ÿà®®à¯ à®…à®±à®¿à®•'
+                ? 'QR குறியீட்டுடன் விவசாய தடம் அறிக'
                 : language === 'hi'
-                ? 'à¤•à¥à¤¯à¥‚à¤†à¤° à¤•à¥‹à¤¡ à¤¸à¥‡ à¤«à¤¾à¤°à¥à¤® à¤Ÿà¥à¤°à¥‡à¤¸à¤¿à¤¬à¤¿à¤²à¤¿à¤Ÿà¥€ à¤œà¤¾à¤‚à¤šà¥‡à¤‚'
+                ? 'क्यूआर कोड से फार्म ट्रेसिबिलिटी जांचें'
                 : 'Inspect Batch Traceability & Cold Chain'}
             </h4>
             <p className="text-[11px] text-[#827D6B]">
               {language === 'ta'
-                ? 'à®…à®±à¯à®µà®Ÿà¯ˆ à®¤à¯‡à®¤à®¿, à®šà¯‚à®°à®¿à®¯ à®•à¯à®³à®¿à®°à¯ à®…à®±à¯ˆ à®¨à®¿à®²à¯ˆ à®®à®±à¯à®±à¯à®®à¯ à®µà®¿à®µà®šà®¾à®¯à®¿ à®µà®¿à®µà®°à®™à¯à®•à®³à¯'
+                ? 'அறுவடை தேதி, சூரிய குளிர் அறை நிலை மற்றும் விவசாயி விவரங்கள்'
                 : language === 'hi'
-                ? 'à¤•à¤Ÿà¤¾à¤ˆ à¤•à¥€ à¤¤à¤¾à¤°à¥€à¤–, à¤¸à¥Œà¤° à¤•à¥‹à¤²à¥à¤¡ à¤°à¥‚à¤® à¤¤à¤¾à¤ªà¤®à¤¾à¤¨ à¤”à¤° à¤•à¤¿à¤¸à¤¾à¤¨ à¤µà¤¿à¤µà¤°à¤£'
+                ? 'कटाई की तारीख, सौर कोल्ड रूम तापमान और किसान विवरण'
                 : 'Audit harvest dates, solar temperature logs, and farmer KYC.'}
             </p>
           </div>
@@ -244,18 +244,17 @@ export const LoggedOutView: React.FC<LoggedOutViewProps> = ({
             onClick={() => onOpenTraceability('BATCH_COIMB_01')}
             className="px-4 py-2 bg-white hover:bg-[#FDFCF8] text-[#2D3129] border border-[#E6E2D3] rounded-xl text-xs font-bold transition-colors"
           >
-            {language === 'ta' ? 'à®®à®¾à®¤à®¿à®°à®¿ QR à®†à®¯à¯à®µà¯' : language === 'hi' ? 'à¤¡à¥‡à¤®à¥‹ QR à¤œà¤¾à¤‚à¤š' : 'Test QR Scan'}
+            {language === 'ta' ? 'மாதிரி QR ஆய்வு' : language === 'hi' ? 'डेमो QR जांच' : 'Test QR Scan'}
           </button>
           <button
             onClick={onOpenIVR}
             className="px-4 py-2 bg-[#D97757] hover:bg-[#BF5E3E] text-white rounded-xl text-xs font-bold transition-colors flex items-center gap-1.5"
           >
             <PhoneCall className="w-3.5 h-3.5" />
-            <span>{language === 'ta' ? 'IVR à®Ÿà¯†à®®à¯‹' : language === 'hi' ? 'IVR à¤¡à¥‡à¤®à¥‹' : 'IVR Voice'}</span>
+            <span>{language === 'ta' ? 'IVR டெமோ' : language === 'hi' ? 'IVR डेमो' : 'IVR Voice'}</span>
           </button>
         </div>
       </div>
     </div>
   );
 };
-

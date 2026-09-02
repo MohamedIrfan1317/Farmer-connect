@@ -70,44 +70,44 @@ export const FarmerOrders: React.FC<FarmerOrdersProps> = ({
       case 'ORDER_PLACED':
         return (
           <span className="px-3 py-1 bg-[#E9C46A]/20 text-[#2D3129] border border-[#E9C46A] rounded-full text-xs font-bold animate-pulse">
-            âš¡ Action Needed: New Request
+            ⚡ Action Needed: New Request
           </span>
         );
       case 'FARMER_ACCEPTED':
         return (
           <span className="px-3 py-1 bg-[#E6F0E4] text-[#4A6741] border border-[#C5D9C1] rounded-full text-xs font-bold">
-            âœ“ Accepted by You
+            ✓ Accepted by You
           </span>
         );
       case 'PREPARING':
         return (
           <span className="px-3 py-1 bg-[#F2EFE6] text-[#2D3129] border border-[#E6E2D3] rounded-full text-xs font-bold">
-            ðŸ§º Packing & Harvesting
+            🧺 Packing & Harvesting
           </span>
         );
       case 'READY_FOR_PICKUP':
         return (
           <span className="px-3 py-1 bg-[#A8D5BA]/30 text-[#2D3129] border border-[#8BB99D] rounded-full text-xs font-bold">
-            ðŸ“¦ Ready for Pickup
+            📦 Ready for Pickup
           </span>
         );
       case 'IN_TRANSIT':
       case 'PICKED_UP':
         return (
           <span className="px-3 py-1 bg-[#4A6741] text-white rounded-full text-xs font-bold">
-            ðŸšš On the Way ({orderEta(orders[0])})
+            🚚 On the Way ({orderEta(orders[0])})
           </span>
         );
       case 'DELIVERED':
         return (
           <span className="px-3 py-1 bg-[#F2EFE6] text-[#827D6B] border border-[#E6E2D3] rounded-full text-xs font-bold">
-            ðŸŽ‰ Delivered
+            🎉 Delivered
           </span>
         );
       case 'REJECTED':
         return (
           <span className="px-3 py-1 bg-[#D97757]/15 text-[#D97757] border border-[#D97757]/30 rounded-full text-xs font-bold">
-            âœ• Rejected
+            ✕ Rejected
           </span>
         );
       default:
@@ -192,10 +192,10 @@ export const FarmerOrders: React.FC<FarmerOrdersProps> = ({
                       <div>
                         <span className="font-bold text-[#2D3129] block">{item.productName}</span>
                         <span className="text-[11px] text-[#827D6B]">
-                          {item.quantity} {item.unit} @ â‚¹{item.unitPrice}/{item.unit}
+                          {item.quantity} {item.unit} @ ₹{item.unitPrice}/{item.unit}
                         </span>
                       </div>
-                      <span className="font-bold text-[#2D3129]">â‚¹{item.totalPrice}</span>
+                      <span className="font-bold text-[#2D3129]">₹{item.totalPrice}</span>
                     </div>
                   ))}
                 </div>
@@ -207,7 +207,7 @@ export const FarmerOrders: React.FC<FarmerOrdersProps> = ({
                       Total Farmer Payout
                     </span>
                     <div className="text-2xl font-black text-[#4A6741] font-mono">
-                      â‚¹{order.totalAmount.toLocaleString('en-IN')}
+                      ₹{order.totalAmount.toLocaleString('en-IN')}
                     </div>
                     <span className="text-[11px] text-[#4A6741] font-medium">
                       Direct Bank/UPI Transfer on delivery
@@ -267,4 +267,3 @@ export const FarmerOrders: React.FC<FarmerOrdersProps> = ({
     </div>
   );
 };
-

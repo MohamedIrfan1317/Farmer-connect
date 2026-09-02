@@ -98,7 +98,7 @@ export const TraceabilityModal: React.FC<TraceabilityModalProps> = ({
                 </span>
                 <h4 className="text-base font-extrabold text-[#2D3129]">{matchedProduct.name}</h4>
                 <div className="text-xs text-[#827D6B] font-medium">
-                  Batch: <strong className="font-mono text-[#4A6741]">{matchedProduct.batchId}</strong> â€¢ Quality: <strong className="text-[#2D3129]">{matchedProduct.quality}</strong>
+                  Batch: <strong className="font-mono text-[#4A6741]">{matchedProduct.batchId}</strong> • Quality: <strong className="text-[#2D3129]">{matchedProduct.quality}</strong>
                 </div>
                 <div className="text-xs text-[#827D6B]">
                   Farmer: <strong className="text-[#2D3129]">{matchedProduct.farmerName}</strong> ({matchedProduct.farmerLocation})
@@ -123,7 +123,7 @@ export const TraceabilityModal: React.FC<TraceabilityModalProps> = ({
                 {/* Stage 1 */}
                 <div className="relative bg-[#FDFCF8] p-3.5 rounded-2xl border border-[#E6E2D3]">
                   <div className="absolute -left-[31px] top-3.5 w-6 h-6 rounded-full bg-[#4A6741] text-white flex items-center justify-center text-[10px]">
-                    ðŸŒ±
+                    🌱
                   </div>
                   <div className="flex items-center justify-between">
                     <strong className="text-[#2D3129] text-xs font-bold">1. Harvested at Farm</strong>
@@ -137,7 +137,7 @@ export const TraceabilityModal: React.FC<TraceabilityModalProps> = ({
                 {/* Stage 2 */}
                 <div className="relative bg-[#FDFCF8] p-3.5 rounded-2xl border border-[#E6E2D3]">
                   <div className="absolute -left-[31px] top-3.5 w-6 h-6 rounded-full bg-[#4A6741] text-white flex items-center justify-center text-[10px]">
-                    â„ï¸
+                    ❄️
                   </div>
                   <div className="flex items-center justify-between">
                     <strong className="text-[#2D3129] text-xs font-bold">2. Solar Cold Storage Pre-Cooling</strong>
@@ -147,7 +147,7 @@ export const TraceabilityModal: React.FC<TraceabilityModalProps> = ({
                   </div>
                   <p className="text-[#827D6B] mt-1">
                     {matchedProduct.storageRequired
-                      ? `Stored at Thondamuthur FPO Solar Cold Room (Crate: ${matchedProduct.crateId || 'CRT-V-42'}) at steady 4.2Â°C / 88% humidity powered 100% by rooftop solar panels.`
+                      ? `Stored at Thondamuthur FPO Solar Cold Room (Crate: ${matchedProduct.crateId || 'CRT-V-42'}) at steady 4.2°C / 88% humidity powered 100% by rooftop solar panels.`
                       : 'Direct farm gate dispatch to local customer community.'}
                   </p>
                 </div>
@@ -155,7 +155,7 @@ export const TraceabilityModal: React.FC<TraceabilityModalProps> = ({
                 {/* Stage 3 */}
                 <div className="relative bg-[#FDFCF8] p-3.5 rounded-2xl border border-[#E6E2D3]">
                   <div className="absolute -left-[31px] top-3.5 w-6 h-6 rounded-full bg-[#D97757] text-white flex items-center justify-center text-[10px]">
-                    ðŸ“¦
+                    📦
                   </div>
                   <div className="flex items-center justify-between">
                     <strong className="text-[#2D3129] text-xs font-bold">3. Packaged & QR Coded</strong>
@@ -169,7 +169,7 @@ export const TraceabilityModal: React.FC<TraceabilityModalProps> = ({
                 {/* Stage 4 */}
                 <div className="relative bg-[#FDFCF8] p-3.5 rounded-2xl border border-[#E6E2D3]">
                   <div className="absolute -left-[31px] top-3.5 w-6 h-6 rounded-full bg-[#2D3129] text-white flex items-center justify-center text-[10px]">
-                    ðŸšš
+                    🚚
                   </div>
                   <div className="flex items-center justify-between">
                     <strong className="text-[#2D3129] text-xs font-bold">4. Clustered Farm Transit</strong>
@@ -189,4 +189,3 @@ export const TraceabilityModal: React.FC<TraceabilityModalProps> = ({
     </div>
   );
 };
-

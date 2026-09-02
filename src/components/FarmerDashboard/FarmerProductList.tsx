@@ -133,7 +133,7 @@ export const FarmerProductList: React.FC<FarmerProductListProps> = ({
                     <div className="absolute bottom-2.5 right-2.5 bg-white/95 backdrop-blur-sm px-3 py-1 rounded-2xl shadow-sm border border-[#E6E2D3] text-right">
                       <span className="text-[10px] text-[#827D6B] block font-medium">Selling Price</span>
                       <span className="text-base font-black text-[#D97757] font-mono">
-                        â‚¹{product.expectedPrice}/{product.unit}
+                        ₹{product.expectedPrice}/{product.unit}
                       </span>
                     </div>
                   </div>
@@ -146,7 +146,7 @@ export const FarmerProductList: React.FC<FarmerProductListProps> = ({
                           {product.name}
                         </h4>
                         <span className="text-[11px] text-[#827D6B] font-mono block">
-                          Batch: {product.batchId} â€¢ Grade: {product.quality}
+                          Batch: {product.batchId} • Grade: {product.quality}
                         </span>
                       </div>
                       <span className="px-2 py-0.5 rounded-md text-[10px] font-bold bg-[#F2EFE6] text-[#827D6B] border border-[#E6E2D3]">
@@ -235,7 +235,7 @@ export const FarmerProductList: React.FC<FarmerProductListProps> = ({
           <div className="bg-white rounded-3xl max-w-sm w-full p-6 text-center shadow-xl border border-[#E6E2D3]">
             <h4 className="text-base font-bold text-[#2D3129]">{activeQrModal.name}</h4>
             <p className="text-xs text-[#827D6B] mt-0.5">
-              Batch #{activeQrModal.batchId} â€¢ Farmer #{activeQrModal.farmerId}
+              Batch #{activeQrModal.batchId} • Farmer #{activeQrModal.farmerId}
             </p>
 
             <div className="my-5 flex justify-center p-3 bg-[#FDFCF8] rounded-2xl border border-[#E6E2D3]">
@@ -276,4 +276,3 @@ export const FarmerProductList: React.FC<FarmerProductListProps> = ({
     </div>
   );
 };
-

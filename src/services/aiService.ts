@@ -42,7 +42,7 @@ export class AIService {
   public static getDemandForecasts(location: string = 'Coimbatore'): DemandPrediction[] {
     return [
       {
-        productName: 'Country Tomatoes (à®¨à®¾à®Ÿà¯à®Ÿà¯ à®¤à®•à¯à®•à®¾à®³à®¿)',
+        productName: 'Country Tomatoes (நாட்டு தக்காளி)',
         category: 'VEGETABLE',
         location,
         forecastPeriod: 'Next 7 Days (Festival & Hotel Surge)',
@@ -52,7 +52,7 @@ export class AIService {
         primaryBuyerTypes: ['Restaurants', 'Mess Kitchens', 'Household Grocery'],
       },
       {
-        productName: 'Milled Ponni Rice (à®…à®°à®¿à®šà®¿)',
+        productName: 'Milled Ponni Rice (அரிசி)',
         category: 'RICE',
         location,
         forecastPeriod: 'Monthly Regular Demand',
@@ -62,7 +62,7 @@ export class AIService {
         primaryBuyerTypes: ['Bulk Retailers', 'Hostels', 'Families'],
       },
       {
-        productName: 'Red Onion (à®µà¯†à®™à¯à®•à®¾à®¯à®®à¯)',
+        productName: 'Red Onion (வெங்காயம்)',
         category: 'VEGETABLE',
         location,
         forecastPeriod: 'Next 10 Days',
@@ -72,7 +72,7 @@ export class AIService {
         primaryBuyerTypes: ['Wholesale Markets', 'Daily Consumers'],
       },
       {
-        productName: 'Bhavani Ponni Raw Paddy (à®¨à¯†à®²à¯)',
+        productName: 'Bhavani Ponni Raw Paddy (நெல்)',
         category: 'PADDY',
         location,
         forecastPeriod: 'Upcoming Procurement Cycle',
@@ -292,4 +292,3 @@ export class AIService {
     };
   }
 }
-

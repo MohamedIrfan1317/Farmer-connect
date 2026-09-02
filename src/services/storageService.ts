@@ -111,11 +111,11 @@ const INITIAL_PRODUCTS: ProductListing[] = [
     farmerDistrict: 'Coimbatore',
     batchId: 'BATCH-TM-2026-089',
     category: 'VEGETABLE',
-    name: 'Country Tomatoes (à®¨à®¾à®Ÿà¯à®Ÿà¯ à®¤à®•à¯à®•à®¾à®³à®¿)',
+    name: 'Country Tomatoes (நாட்டு தக்காளி)',
     nameTranslations: {
-      ta: 'à®¨à®¾à®Ÿà¯à®Ÿà¯ à®¤à®•à¯à®•à®¾à®³à®¿',
+      ta: 'நாட்டு தக்காளி',
       en: 'Country Tomatoes',
-      hi: 'à¤¦à¥‡à¤¸à¥€ à¤Ÿà¤®à¤¾à¤Ÿà¤°',
+      hi: 'देसी टमाटर',
     },
     quantity: 120,
     originalQuantity: 200,
@@ -147,11 +147,11 @@ const INITIAL_PRODUCTS: ProductListing[] = [
     farmerDistrict: 'Coimbatore',
     batchId: 'BATCH-PAD-2026-012',
     category: 'PADDY',
-    name: 'Bhavani Ponni Raw Paddy (à®ªà®µà®¾à®©à®¿ à®ªà¯Šà®©à¯à®©à®¿ à®ªà®šà¯à®šà¯ˆ à®¨à¯†à®²à¯)',
+    name: 'Bhavani Ponni Raw Paddy (பவானி பொன்னி பச்சை நெல்)',
     nameTranslations: {
-      ta: 'à®ªà®µà®¾à®©à®¿ à®ªà¯Šà®©à¯à®©à®¿ à®ªà®šà¯à®šà¯ˆ à®¨à¯†à®²à¯',
+      ta: 'பவானி பொன்னி பச்சை நெல்',
       en: 'Bhavani Ponni Raw Paddy',
-      hi: 'à¤­à¤µà¤¾à¤¨à¥€ à¤ªà¥‹à¤¨à¥à¤¨à¥€ à¤•à¤šà¥à¤šà¤¾ à¤§à¤¾à¤¨',
+      hi: 'भवानी पोन्नी कच्चा धान',
     },
     quantity: 280, // bags
     originalQuantity: 300,
@@ -186,11 +186,11 @@ const INITIAL_PRODUCTS: ProductListing[] = [
     farmerDistrict: 'Coimbatore',
     batchId: 'BATCH-RIC-2026-004',
     category: 'RICE',
-    name: 'Deluxe Milled Ponni Rice (à®…à®°à¯ˆà®¤à¯à®¤ à®ªà¯Šà®©à¯à®©à®¿ à®…à®°à®¿à®šà®¿)',
+    name: 'Deluxe Milled Ponni Rice (அரைத்த பொன்னி அரிசி)',
     nameTranslations: {
-      ta: 'à®…à®°à¯ˆà®¤à¯à®¤ à®ªà¯Šà®©à¯à®©à®¿ à®…à®°à®¿à®šà®¿',
+      ta: 'அரைத்த பொன்னி அரிசி',
       en: 'Deluxe Milled Ponni Rice',
-      hi: 'à¤ªà¥‰à¤²à¤¿à¤¶ à¤ªà¥‹à¤¨à¥à¤¨à¥€ à¤šà¤¾à¤µà¤²',
+      hi: 'पॉलिश पोन्नी चावल',
     },
     quantity: 680, // kg (from 20 bags milled)
     originalQuantity: 680,
@@ -220,11 +220,11 @@ const INITIAL_PRODUCTS: ProductListing[] = [
     farmerDistrict: 'Varanasi',
     batchId: 'BATCH-WHT-2026-051',
     category: 'WHEAT',
-    name: 'Sharbati Raw Golden Wheat (à¤¶à¤°à¤¬à¤¤à¥€ à¤•à¤šà¥à¤šà¤¾ à¤—à¥‡à¤¹à¥‚à¤‚)',
+    name: 'Sharbati Raw Golden Wheat (शरबती कच्चा गेहूं)',
     nameTranslations: {
-      ta: 'à®šà®°à¯à®ªà®¤à®¿ à®®à¯‚à®² à®•à¯‹à®¤à¯à®®à¯ˆ',
+      ta: 'சர்பதி மூல கோதுமை',
       en: 'Sharbati Raw Golden Wheat',
-      hi: 'à¤¶à¤°à¤¬à¤¤à¥€ à¤•à¤šà¥à¤šà¤¾ à¤—à¥‡à¤¹à¥‚à¤‚',
+      hi: 'शरबती कच्चा गेहूं',
     },
     quantity: 150,
     originalQuantity: 150,
@@ -254,11 +254,11 @@ const INITIAL_PRODUCTS: ProductListing[] = [
     farmerDistrict: 'Coimbatore',
     batchId: 'BATCH-BRJ-2026-077',
     category: 'VEGETABLE',
-    name: 'Green Round Brinjal (à®ªà®šà¯à®šà¯ˆ à®•à®¤à¯à®¤à®°à®¿à®•à¯à®•à®¾à®¯à¯)',
+    name: 'Green Round Brinjal (பச்சை கத்தரிக்காய்)',
     nameTranslations: {
-      ta: 'à®ªà®šà¯à®šà¯ˆ à®•à®¤à¯à®¤à®°à®¿à®•à¯à®•à®¾à®¯à¯',
+      ta: 'பச்சை கத்தரிக்காய்',
       en: 'Green Round Brinjal',
-      hi: 'à¤¹à¤°à¤¾ à¤—à¥‹à¤² à¤¬à¥ˆà¤‚à¤—à¤¨',
+      hi: 'हरा गोल बैंगन',
     },
     quantity: 80,
     originalQuantity: 100,
@@ -290,11 +290,11 @@ const INITIAL_PRODUCTS: ProductListing[] = [
     farmerDistrict: 'Varanasi',
     batchId: 'BATCH-ONN-2026-042',
     category: 'VEGETABLE',
-    name: 'Red Bellary Onion (à®šà®¿à®µà®ªà¯à®ªà¯ à®µà¯†à®™à¯à®•à®¾à®¯à®®à¯)',
+    name: 'Red Bellary Onion (சிவப்பு வெங்காயம்)',
     nameTranslations: {
-      ta: 'à®šà®¿à®µà®ªà¯à®ªà¯ à®µà¯†à®™à¯à®•à®¾à®¯à®®à¯',
+      ta: 'சிவப்பு வெங்காயம்',
       en: 'Red Bellary Onion',
-      hi: 'à¤²à¤¾à¤² à¤ªà¥à¤¯à¤¾à¤œ',
+      hi: 'लाल प्याज',
     },
     quantity: 450,
     originalQuantity: 500,
@@ -324,11 +324,11 @@ const INITIAL_PRODUCTS: ProductListing[] = [
     farmerDistrict: 'Coimbatore',
     batchId: 'BATCH-BAN-2026-019',
     category: 'FRUIT',
-    name: 'Grand Naine Cavendish Banana (à®µà®¾à®´à¯ˆà®ªà¯à®ªà®´à®®à¯)',
+    name: 'Grand Naine Cavendish Banana (வாழைப்பழம்)',
     nameTranslations: {
-      ta: 'à®¨à¯‡à®¨à¯à®¤à®¿à®°à®®à¯ à®µà®¾à®´à¯ˆà®ªà¯à®ªà®´à®®à¯',
+      ta: 'நேந்திரம் வாழைப்பழம்',
       en: 'Grand Naine Banana',
-      hi: 'à¤•à¥‡à¤²à¤¾ (à¤—à¥à¤°à¥ˆà¤‚à¤¡ à¤¨à¥ˆà¤¨)',
+      hi: 'केला (ग्रैंड नैन)',
     },
     quantity: 35,
     originalQuantity: 60,
@@ -360,11 +360,11 @@ const INITIAL_PRODUCTS: ProductListing[] = [
     farmerDistrict: 'Varanasi',
     batchId: 'BATCH-POT-2026-099',
     category: 'VEGETABLE',
-    name: 'Fresh Jyoti Potato (à®‰à®°à¯à®³à¯ˆà®•à¯à®•à®¿à®´à®™à¯à®•à¯)',
+    name: 'Fresh Jyoti Potato (உருளைக்கிழங்கு)',
     nameTranslations: {
-      ta: 'à®‰à®°à¯à®³à¯ˆà®•à¯à®•à®¿à®´à®™à¯à®•à¯',
+      ta: 'உருளைக்கிழங்கு',
       en: 'Fresh Jyoti Potato',
-      hi: 'à¤œà¥à¤¯à¥‹à¤¤à¤¿ à¤†à¤²à¥‚',
+      hi: 'ज्योति आलू',
     },
     quantity: 800,
     originalQuantity: 1000,
@@ -410,7 +410,7 @@ const INITIAL_COLD_ROOMS: ColdRoom[] = [
         farmerId: 'farmer_01',
         farmerName: 'Muthusamy Gounder',
         batchId: 'BATCH-TM-2026-089',
-        productName: 'Country Tomatoes (à®¨à®¾à®Ÿà¯à®Ÿà¯ à®¤à®•à¯à®•à®¾à®³à®¿)',
+        productName: 'Country Tomatoes (நாட்டு தக்காளி)',
         category: 'VEGETABLE',
         quantity: 120,
         unit: 'kg',
@@ -517,7 +517,7 @@ const INITIAL_ORDERS: Order[] = [
     items: [
       {
         productId: 'prod_01',
-        productName: 'Country Tomatoes (à®¨à®¾à®Ÿà¯à®Ÿà¯ à®¤à®•à¯à®•à®¾à®³à®¿)',
+        productName: 'Country Tomatoes (நாட்டு தக்காளி)',
         category: 'VEGETABLE',
         quantity: 10,
         unit: 'kg',
@@ -591,7 +591,7 @@ const INITIAL_ORDERS: Order[] = [
     items: [
       {
         productId: 'prod_02',
-        productName: 'Small Shallot Onions (à®šà®¿à®©à¯à®© à®µà¯†à®™à¯à®•à®¾à®¯à®®à¯)',
+        productName: 'Small Shallot Onions (சின்ன வெங்காயம்)',
         category: 'VEGETABLE',
         quantity: 5,
         unit: 'kg',
@@ -604,7 +604,7 @@ const INITIAL_ORDERS: Order[] = [
       },
       {
         productId: 'prod_05',
-        productName: 'Fresh Country Spinach (à®ªà®šà®²à¯ˆà®•à¯ à®•à¯€à®°à¯ˆ)',
+        productName: 'Fresh Country Spinach (பசலைக் கீரை)',
         category: 'VEGETABLE',
         quantity: 4,
         unit: 'piece',
@@ -655,7 +655,7 @@ const INITIAL_ORDERS: Order[] = [
     items: [
       {
         productId: 'prod_04',
-        productName: 'Traditional Raw Ponni Paddy (à®ªà®šà¯à®šà¯ˆ à®¨à¯†à®²à¯ à®®à¯‚à®Ÿà¯à®Ÿà¯ˆ)',
+        productName: 'Traditional Raw Ponni Paddy (பச்சை நெல் மூட்டை)',
         category: 'PADDY',
         quantity: 2,
         unit: 'bag',
@@ -720,7 +720,7 @@ const INITIAL_BULK_RFQS: BulkRequirement[] = [
     buyerLocation: 'Gandhipuram, Coimbatore (6.0 km)',
     buyerPhone: '9894455667',
     category: 'VEGETABLE',
-    productName: 'Country Tomatoes (à®¨à®¾à®Ÿà¯à®Ÿà¯ à®¤à®•à¯à®•à®¾à®³à®¿)',
+    productName: 'Country Tomatoes (நாட்டு தக்காளி)',
     requiredQuantity: 500,
     unit: 'kg',
     targetPrice: 20,
@@ -774,7 +774,7 @@ const INITIAL_NOTIFICATIONS: NotificationItem[] = [
     userId: 'farmer_01',
     userRole: 'FARMER',
     title: 'New Nearby Grocery Order Received!',
-    message: 'Kavitha (3.5 km away, RS Puram) ordered 5 kg Shallots & 4 pcs Country Spinach (â‚¹270). Instant direct settlement locked.',
+    message: 'Kavitha (3.5 km away, RS Puram) ordered 5 kg Shallots & 4 pcs Country Spinach (₹270). Instant direct settlement locked.',
     type: 'ORDER',
     read: false,
     createdAt: new Date(Date.now() - 1000 * 60 * 15).toISOString(),
@@ -805,7 +805,7 @@ const INITIAL_NOTIFICATIONS: NotificationItem[] = [
     userId: 'farmer_01',
     userRole: 'FARMER',
     title: 'New Bulk RFQ: 500 kg Country Tomatoes',
-    message: 'Annapoorna Hospitality Group posted an urgent RFQ in Gandhipuram @ target price â‚¹20/kg for tomorrow morning delivery.',
+    message: 'Annapoorna Hospitality Group posted an urgent RFQ in Gandhipuram @ target price ₹20/kg for tomorrow morning delivery.',
     type: 'BULK_RFQ',
     read: false,
     createdAt: new Date(Date.now() - 3600 * 1000 * 2).toISOString(),
@@ -821,7 +821,7 @@ const INITIAL_NOTIFICATIONS: NotificationItem[] = [
     id: 'notif_04',
     userId: 'farmer_01',
     userRole: 'FARMER',
-    title: 'âš ï¸ Perishable Stock Aging Alert (Day 5)',
+    title: '⚠️ Perishable Stock Aging Alert (Day 5)',
     message: '35 bags of Cavendish Bananas & 45 kg Country Tomatoes in Plot #2 are entering Day 5. Recommended 15% discount for local restaurants.',
     type: 'ALERT',
     read: false,
@@ -837,7 +837,7 @@ const INITIAL_NOTIFICATIONS: NotificationItem[] = [
     id: 'notif_05',
     userId: 'grocery_01',
     userRole: 'GROCERY',
-    title: 'Order Status Update: In Transit ðŸšš',
+    title: 'Order Status Update: In Transit 🚚',
     message: 'Your order #ORD-2026-9041 from Farmer Ramasamy K has departed Kinathukadavu. ETA: Today by 5:45 PM.',
     type: 'ORDER',
     read: false,
@@ -868,7 +868,7 @@ const INITIAL_NOTIFICATIONS: NotificationItem[] = [
     userId: 'bulk_01',
     userRole: 'BULK',
     title: 'Farmer Counter-Offer Submitted',
-    message: 'Farmer Muthusamy Gounder submitted counter-offer: 300 kg Tomatoes @ â‚¹22/kg for RFQ-2026-044.',
+    message: 'Farmer Muthusamy Gounder submitted counter-offer: 300 kg Tomatoes @ ₹22/kg for RFQ-2026-044.',
     type: 'BULK_RFQ',
     read: false,
     createdAt: new Date(Date.now() - 3600 * 1000 * 1).toISOString(),
@@ -1235,9 +1235,9 @@ class StorageService {
       category: 'RICE',
       name: params.riceVarietyName,
       nameTranslations: {
-        ta: `${params.riceVarietyName} (à®®à®¤à®¿à®ªà¯à®ªà¯à®•à¯ à®•à¯‚à®Ÿà¯à®Ÿà®ªà¯à®ªà®Ÿà¯à®Ÿ à®…à®°à®¿à®šà®¿)`,
+        ta: `${params.riceVarietyName} (மதிப்புக் கூட்டப்பட்ட அரிசி)`,
         en: `${params.riceVarietyName} (Milled Rice)`,
-        hi: `${params.riceVarietyName} (à¤¤à¥ˆà¤¯à¤¾à¤° à¤šà¤¾à¤µà¤²)`,
+        hi: `${params.riceVarietyName} (तैयार चावल)`,
       },
       quantity: milledRiceKg,
       originalQuantity: milledRiceKg,
@@ -1376,7 +1376,7 @@ class StorageService {
       userId: firstProduct.farmerId,
       userRole: 'FARMER',
       title: 'New Nearby Order Received!',
-      message: `Buyer ${orderData.buyer.name} (${orderData.buyer.distanceKm || 3.2} km) ordered â‚¹${totalAmount} worth of produce. Tap to Accept/Reject.`,
+      message: `Buyer ${orderData.buyer.name} (${orderData.buyer.distanceKm || 3.2} km) ordered ₹${totalAmount} worth of produce. Tap to Accept/Reject.`,
       type: 'ORDER',
       actionLink: `/orders/${orderId}`,
     });
@@ -1466,7 +1466,7 @@ class StorageService {
           userId: farmer.id,
           userRole: 'FARMER',
           title: 'New Bulk Buyer RFQ in your area!',
-          message: `${newRfq.buyerBusinessName} requested ${newRfq.requiredQuantity} ${newRfq.unit} of ${newRfq.productName} @ target price â‚¹${newRfq.targetPrice}/${newRfq.unit}.`,
+          message: `${newRfq.buyerBusinessName} requested ${newRfq.requiredQuantity} ${newRfq.unit} of ${newRfq.productName} @ target price ₹${newRfq.targetPrice}/${newRfq.unit}.`,
           type: 'BULK_RFQ',
         });
       });
@@ -1528,7 +1528,7 @@ class StorageService {
           userId: rfq.buyerId,
           userRole: 'BULK',
           title: 'New Offer for your Bulk RFQ!',
-          message: `Farmer ${offerData.farmer.name} offered ${offerData.offeredQuantity} ${rfq.unit} @ â‚¹${offerData.offeredPrice}/${rfq.unit}.`,
+          message: `Farmer ${offerData.farmer.name} offered ${offerData.offeredQuantity} ${rfq.unit} @ ₹${offerData.offeredPrice}/${rfq.unit}.`,
           type: 'BULK_RFQ',
         });
 
@@ -1626,7 +1626,7 @@ class StorageService {
         userId: acceptedOffer.farmerId,
         userRole: 'FARMER',
         title: 'Bulk Deal Accepted & Quantity Locked!',
-        message: `${targetRfq.buyerBusinessName} accepted your offer for ${acceptedOffer.offeredQuantity} ${acceptedOffer.unit} @ â‚¹${acceptedOffer.offeredPrice}/${acceptedOffer.unit}. Order #${orderId} generated.`,
+        message: `${targetRfq.buyerBusinessName} accepted your offer for ${acceptedOffer.offeredQuantity} ${acceptedOffer.unit} @ ₹${acceptedOffer.offeredPrice}/${acceptedOffer.unit}. Order #${orderId} generated.`,
         type: 'ORDER',
       });
     }
@@ -1753,7 +1753,7 @@ class StorageService {
     return this.addNotification({
       userId: this.currentUser?.id || 'farmer_01',
       userRole: this.currentUser?.role || 'FARMER',
-      title: `âš¡ Live Dispatch: Order #${orderId} ${randomStatus.replace('_', ' ')}`,
+      title: `⚡ Live Dispatch: Order #${orderId} ${randomStatus.replace('_', ' ')}`,
       message: `Order #${orderId} updated at ${timeStr}. Delivery corridor transit telemetry active. Verified QR batch attached.`,
       type: 'ORDER',
       metadata: {
@@ -1776,8 +1776,8 @@ class StorageService {
     return this.addNotification({
       userId: this.currentUser?.id || 'farmer_01',
       userRole: this.currentUser?.role || 'FARMER',
-      title: `ðŸ¢ New Commercial RFQ: ${crop.qty} ${crop.name}`,
-      message: `${crop.buyer} posted requirement @ target price â‚¹${crop.price}/kg. Tap to review specs and submit instant farmer offer.`,
+      title: `🏢 New Commercial RFQ: ${crop.qty} ${crop.name}`,
+      message: `${crop.buyer} posted requirement @ target price ₹${crop.price}/kg. Tap to review specs and submit instant farmer offer.`,
       type: 'BULK_RFQ',
       metadata: {
         rfqId,
@@ -1798,7 +1798,7 @@ class StorageService {
     return this.addNotification({
       userId: this.currentUser?.id || 'farmer_01',
       userRole: this.currentUser?.role || 'FARMER',
-      title: `âš ï¸ Stock Aging Threshold Alert: ${item.crop}`,
+      title: `⚠️ Stock Aging Threshold Alert: ${item.crop}`,
       message: `Stock has been stored for ${item.days} days. ${item.action}`,
       type: 'ALERT',
       metadata: {
@@ -1872,4 +1872,3 @@ class StorageService {
 }
 
 export const storageService = new StorageService();
-

@@ -150,9 +150,9 @@ export const SearchEngineModal: React.FC<SearchEngineModalProps> = ({
     setIsListening(true);
     setVoiceNotice(
       language === 'ta'
-        ? 'à®•à¯‡à®Ÿà¯à®•à®¿à®±à®¤à¯... "à®¨à®¾à®Ÿà¯à®Ÿà¯ à®¤à®•à¯à®•à®¾à®³à®¿" à®…à®²à¯à®²à®¤à¯ "à®ªà®µà®¾à®©à®¿ à®¨à¯†à®²à¯" à®Žà®©à¯à®±à¯ à®šà¯Šà®²à¯à®²à®µà¯à®®à¯'
+        ? 'கேட்கிறது... "நாட்டு தக்காளி" அல்லது "பவானி நெல்" என்று சொல்லவும்'
         : language === 'hi'
-        ? 'à¤¸à¥à¤¨ à¤°à¤¹à¤¾ à¤¹à¥‚à¤... "à¤¦à¥‡à¤¸à¥€ à¤Ÿà¤®à¤¾à¤Ÿà¤°" à¤¯à¤¾ "à¤•à¥‹à¤¯à¤‚à¤¬à¤Ÿà¥‚à¤° à¤§à¤¾à¤¨" à¤¬à¥‹à¤²à¥‡à¤‚'
+        ? 'सुन रहा हूँ... "देसी टमाटर" या "कोयंबटूर धान" बोलें'
         : 'Listening... Speak crop name e.g. "Country Tomatoes" or "Ponni Rice"'
     );
 
@@ -193,9 +193,9 @@ export const SearchEngineModal: React.FC<SearchEngineModalProps> = ({
     // Graceful vernacular simulation if browser mic access is restricted in iframe
     const voiceSamples =
       language === 'ta'
-        ? ['à®¨à®¾à®Ÿà¯à®Ÿà¯ à®¤à®•à¯à®•à®¾à®³à®¿', 'à®ªà®µà®¾à®©à®¿ à®ªà¯Šà®©à¯à®©à®¿ à®¨à¯†à®²à¯', 'à®šà®¿à®µà®ªà¯à®ªà¯ à®µà¯†à®™à¯à®•à®¾à®¯à®®à¯', 'à®•à¯à®³à®¿à®°à¯ à®…à®±à¯ˆ à®¤à®•à¯à®•à®¾à®³à®¿']
+        ? ['நாட்டு தக்காளி', 'பவானி பொன்னி நெல்', 'சிவப்பு வெங்காயம்', 'குளிர் அறை தக்காளி']
         : language === 'hi'
-        ? ['à¤¦à¥‡à¤¸à¥€ à¤Ÿà¤®à¤¾à¤Ÿà¤°', 'à¤¶à¤°à¤¬à¤¤à¥€ à¤•à¤šà¥à¤šà¤¾ à¤—à¥‡à¤¹à¥‚à¤‚', 'à¤²à¤¾à¤² à¤ªà¥à¤¯à¤¾à¤œ', 'à¤¸à¥‹à¤²à¤° à¤•à¥‹à¤²à¥à¤¡ à¤¸à¥à¤Ÿà¥‹à¤°à¥‡à¤œ']
+        ? ['देसी टमाटर', 'शरबती कच्चा गेहूं', 'लाल प्याज', 'सोलर कोल्ड स्टोरेज']
         : ['Country Tomatoes', 'Deluxe Ponni Rice', 'Solar Cold Storage Lots', 'Organic Brinjal'];
 
     const chosen = voiceSamples[Math.floor(Math.random() * voiceSamples.length)];
@@ -226,7 +226,7 @@ export const SearchEngineModal: React.FC<SearchEngineModalProps> = ({
     });
 
     if (res.success && res.order) {
-      setActionSuccessMessage(`âœ“ Order #${res.order.id} placed directly for 1 ${product.unit} of ${product.name}!`);
+      setActionSuccessMessage(`✓ Order #${res.order.id} placed directly for 1 ${product.unit} of ${product.name}!`);
     } else {
       setActionSuccessMessage(res.error || 'Could not place direct order');
     }
@@ -289,9 +289,9 @@ export const SearchEngineModal: React.FC<SearchEngineModalProps> = ({
                 }}
                 placeholder={
                   language === 'ta'
-                    ? 'à®µà®¿à®µà®šà®¾à®¯ à®ªà®¯à®¿à®°à¯à®•à®³à¯, à®¤à®•à¯à®•à®¾à®³à®¿, à®¨à¯†à®²à¯, à®µà®¿à®µà®šà®¾à®¯à®¿à®•à®³à¯, QR à®ªà¯‡à®Ÿà¯à®šà¯ à®à®Ÿà®¿ à®¤à¯‡à®Ÿà®µà¯à®®à¯...'
+                    ? 'விவசாய பயிர்கள், தக்காளி, நெல், விவசாயிகள், QR பேட்ச் ஐடி தேடவும்...'
                     : language === 'hi'
-                    ? 'à¤«à¤¸à¤²à¥‡à¤‚, à¤Ÿà¤®à¤¾à¤Ÿà¤°, à¤§à¤¾à¤¨, à¤•à¤¿à¤¸à¤¾à¤¨, à¤®à¤‚à¤¡à¥€ à¤­à¤¾à¤µ, à¤•à¥à¤¯à¥‚à¤†à¤° à¤¬à¥ˆà¤š à¤–à¥‹à¤œà¥‡à¤‚...'
+                    ? 'फसलें, टमाटर, धान, किसान, मंडी भाव, क्यूआर बैच खोजें...'
                     : 'Search fresh crops, grains, farmers, batch QR IDs, solar cold rooms, Mandi rates...'
                 }
                 className="w-full pl-3 pr-20 py-3 sm:py-3.5 bg-white border border-[#E6E2D3] rounded-2xl text-sm sm:text-base text-[#2D3129] placeholder-[#827D6B] font-medium focus:ring-2 focus:ring-[#4A6741] focus:border-transparent focus:outline-none shadow-xs"
@@ -357,16 +357,16 @@ export const SearchEngineModal: React.FC<SearchEngineModalProps> = ({
           <div className="mt-3 flex items-center gap-1.5 overflow-x-auto pb-1 text-xs no-scrollbar">
             <span className="text-[10px] font-bold text-[#827D6B] uppercase tracking-wider shrink-0 flex items-center gap-1">
               <Sparkles className="w-3 h-3 text-[#D97757]" />
-              {language === 'ta' ? 'à®µà®¿à®°à¯ˆà®µà¯ à®¤à¯‡à®Ÿà®²à¯:' : language === 'hi' ? 'à¤¤à¥à¤µà¤°à¤¿à¤¤ à¤–à¥‹à¤œ:' : 'Trending:'}
+              {language === 'ta' ? 'விரைவு தேடல்:' : language === 'hi' ? 'त्वरित खोज:' : 'Trending:'}
             </span>
 
             {[
-              { label: language === 'ta' ? 'ðŸ… à®¨à®¾à®Ÿà¯à®Ÿà¯ à®¤à®•à¯à®•à®¾à®³à®¿' : language === 'hi' ? 'ðŸ… à¤¦à¥‡à¤¸à¥€ à¤Ÿà¤®à¤¾à¤Ÿà¤°' : 'ðŸ… Country Tomato', q: 'Country Tomato' },
-              { label: language === 'ta' ? 'ðŸŒ¾ à®ªà®µà®¾à®©à®¿ à®¨à¯†à®²à¯' : language === 'hi' ? 'ðŸŒ¾ à¤­à¤µà¤¾à¤¨à¥€ à¤§à¤¾à¤¨' : 'ðŸŒ¾ Bhavani Paddy', q: 'Bhavani Paddy' },
-              { label: language === 'ta' ? 'ðŸš à®ªà¯Šà®©à¯à®©à®¿ à®…à®°à®¿à®šà®¿' : language === 'hi' ? 'ðŸš à¤ªà¥‹à¤¨à¥à¤¨à¥€ à¤šà¤¾à¤µà¤²' : 'ðŸš Ponni Rice', q: 'Ponni Rice' },
-              { label: language === 'ta' ? 'â„ï¸ à®šà¯‚à®°à®¿à®¯ à®•à¯à®³à®¿à®°à¯ à®…à®±à¯ˆ' : language === 'hi' ? 'â„ï¸ à¤¸à¥‹à¤²à¤° à¤•à¥‹à¤²à¥à¤¡ à¤°à¥‚à¤®' : 'â„ï¸ Solar Cold Storage', q: 'Solar Cold' },
-              { label: language === 'ta' ? 'ðŸŒ± à®‡à®¯à®±à¯à®•à¯ˆ à®šà®¾à®©à¯à®±à¯' : language === 'hi' ? 'ðŸŒ± à¤œà¥ˆà¤µà¤¿à¤• à¤«à¤¸à¤²à¥‡à¤‚' : 'ðŸŒ± 100% Organic', q: 'Organic' },
-              { label: language === 'ta' ? 'ðŸ‘¨â€ðŸŒ¾ à®®à¯à®¤à¯à®¤à¯à®šà®¾à®®à®¿ à®•à®µà¯à®£à¯à®Ÿà®°à¯' : language === 'hi' ? 'ðŸ‘¨â€ðŸŒ¾ à¤®à¥à¤¥à¥à¤¸à¤¾à¤®à¥€' : 'ðŸ‘¨â€ðŸŒ¾ Muthusamy Gounder', q: 'Muthusamy' },
+              { label: language === 'ta' ? '🍅 நாட்டு தக்காளி' : language === 'hi' ? '🍅 देसी टमाटर' : '🍅 Country Tomato', q: 'Country Tomato' },
+              { label: language === 'ta' ? '🌾 பவானி நெல்' : language === 'hi' ? '🌾 भवानी धान' : '🌾 Bhavani Paddy', q: 'Bhavani Paddy' },
+              { label: language === 'ta' ? '🍚 பொன்னி அரிசி' : language === 'hi' ? '🍚 पोन्नी चावल' : '🍚 Ponni Rice', q: 'Ponni Rice' },
+              { label: language === 'ta' ? '❄️ சூரிய குளிர் அறை' : language === 'hi' ? '❄️ सोलर कोल्ड रूम' : '❄️ Solar Cold Storage', q: 'Solar Cold' },
+              { label: language === 'ta' ? '🌱 இயற்கை சான்று' : language === 'hi' ? '🌱 जैविक फसलें' : '🌱 100% Organic', q: 'Organic' },
+              { label: language === 'ta' ? '👨‍🌾 முத்துசாமி கவுண்டர்' : language === 'hi' ? '👨‍🌾 मुथुसामी' : '👨‍🌾 Muthusamy Gounder', q: 'Muthusamy' },
             ].map((chip, idx) => (
               <button
                 key={idx}
@@ -382,12 +382,12 @@ export const SearchEngineModal: React.FC<SearchEngineModalProps> = ({
           <div className="mt-4 pt-3 border-t border-[#E6E2D3] flex flex-wrap items-center justify-between gap-2">
             <div className="flex items-center gap-1 overflow-x-auto text-xs no-scrollbar">
               {[
-                { id: 'ALL', label: language === 'ta' ? 'à®…à®©à¯ˆà®¤à¯à®¤à¯à®®à¯' : language === 'hi' ? 'à¤¸à¤­à¥€' : 'All Results', count: results.totalMatches },
-                { id: 'PRODUCE', label: language === 'ta' ? 'à®ªà®¯à®¿à®°à¯à®•à®³à¯' : language === 'hi' ? 'à¤«à¤¸à¤²à¥‡à¤‚' : 'Fresh Produce', count: results.products.length, icon: Sprout },
-                { id: 'FARMERS', label: language === 'ta' ? 'à®µà®¿à®µà®šà®¾à®¯à®¿à®•à®³à¯' : language === 'hi' ? 'à¤•à¤¿à¤¸à¤¾à¤¨' : 'Farmers & FPO', count: results.farmers.length, icon: Users },
-                { id: 'BATCHES', label: language === 'ta' ? 'QR à®ªà¯‡à®Ÿà¯à®šà¯' : language === 'hi' ? 'à¤•à¥à¤¯à¥‚à¤†à¤° à¤¬à¥ˆà¤š' : 'Batch QR Trace', count: results.matchedBatches.length, icon: QrCode },
-                { id: 'COLD_STORAGE', label: language === 'ta' ? 'à®•à¯à®³à®¿à®°à¯ à®…à®±à¯ˆ' : language === 'hi' ? 'à¤•à¥‹à¤²à¥à¤¡ à¤¸à¥à¤Ÿà¥‹à¤°à¥‡à¤œ' : 'Solar Cold Storage', count: results.coldRooms.length, icon: Snowflake },
-                { id: 'MANDI', label: language === 'ta' ? 'à®®à®£à¯à®Ÿà®¿ à®µà®¿à®²à¯ˆ' : language === 'hi' ? 'à¤®à¤‚à¤¡à¥€ à¤­à¤¾à¤µ' : 'Live Mandi Benchmarks', count: results.mandiItems.length, icon: TrendingUp },
+                { id: 'ALL', label: language === 'ta' ? 'அனைத்தும்' : language === 'hi' ? 'सभी' : 'All Results', count: results.totalMatches },
+                { id: 'PRODUCE', label: language === 'ta' ? 'பயிர்கள்' : language === 'hi' ? 'फसलें' : 'Fresh Produce', count: results.products.length, icon: Sprout },
+                { id: 'FARMERS', label: language === 'ta' ? 'விவசாயிகள்' : language === 'hi' ? 'किसान' : 'Farmers & FPO', count: results.farmers.length, icon: Users },
+                { id: 'BATCHES', label: language === 'ta' ? 'QR பேட்ச்' : language === 'hi' ? 'क्यूआर बैच' : 'Batch QR Trace', count: results.matchedBatches.length, icon: QrCode },
+                { id: 'COLD_STORAGE', label: language === 'ta' ? 'குளிர் அறை' : language === 'hi' ? 'कोल्ड स्टोरेज' : 'Solar Cold Storage', count: results.coldRooms.length, icon: Snowflake },
+                { id: 'MANDI', label: language === 'ta' ? 'மண்டி விலை' : language === 'hi' ? 'मंडी भाव' : 'Live Mandi Benchmarks', count: results.mandiItems.length, icon: TrendingUp },
               ].map((tab) => {
                 const Icon = tab.icon;
                 return (
@@ -423,7 +423,7 @@ export const SearchEngineModal: React.FC<SearchEngineModalProps> = ({
               }`}
             >
               <SlidersHorizontal className="w-3.5 h-3.5" />
-              <span>{language === 'ta' ? 'à®µà®Ÿà®¿à®•à®Ÿà¯à®Ÿà®¿à®•à®³à¯' : language === 'hi' ? 'à¤«à¤¿à¤²à¥à¤Ÿà¤°' : 'Filters'}</span>
+              <span>{language === 'ta' ? 'வடிகட்டிகள்' : language === 'hi' ? 'फिल्टर' : 'Filters'}</span>
               {(selectedCategory !== 'ALL' || isOrganicOnly || storageType !== 'ALL' || buyerEligibility !== 'ALL') && (
                 <span className="w-2 h-2 rounded-full bg-white animate-pulse"></span>
               )}
@@ -460,8 +460,8 @@ export const SearchEngineModal: React.FC<SearchEngineModalProps> = ({
                     className="w-full px-2.5 py-1.5 bg-white border border-[#E6E2D3] rounded-xl text-xs text-[#2D3129] font-medium"
                   >
                     <option value="ALL">All Facilities</option>
-                    <option value="COLD_STORED">â„ï¸ Solar Cold Room Stored</option>
-                    <option value="DIRECT_FARM">ðŸŒ± Direct Farm Gate Dispatch</option>
+                    <option value="COLD_STORED">❄️ Solar Cold Room Stored</option>
+                    <option value="DIRECT_FARM">🌱 Direct Farm Gate Dispatch</option>
                   </select>
                 </div>
 
@@ -505,7 +505,7 @@ export const SearchEngineModal: React.FC<SearchEngineModalProps> = ({
                     onChange={(e) => setIsOrganicOnly(e.target.checked)}
                     className="w-4 h-4 text-[#4A6741] rounded border-[#E6E2D3] focus:ring-[#4A6741]"
                   />
-                  <span>ðŸŒ± Show 100% Certified Organic Only</span>
+                  <span>🌱 Show 100% Certified Organic Only</span>
                 </label>
 
                 <button
@@ -563,12 +563,12 @@ export const SearchEngineModal: React.FC<SearchEngineModalProps> = ({
                             <div className="flex flex-wrap items-center gap-1.5">
                               {product.organic && (
                                 <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-[#E6F0E4] text-[#4A6741]">
-                                  ðŸŒ± Organic
+                                  🌱 Organic
                                 </span>
                               )}
                               {product.storageRequired && (
                                 <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-[#F2EFE6] text-[#2D3129]">
-                                  â„ï¸ Solar Cold Stored ({product.crateId || 'CRT-01'})
+                                  ❄️ Solar Cold Stored ({product.crateId || 'CRT-01'})
                                 </span>
                               )}
                               <span
@@ -591,14 +591,14 @@ export const SearchEngineModal: React.FC<SearchEngineModalProps> = ({
 
                             <div className="flex items-baseline gap-1.5 pt-0.5">
                               <span className="text-base font-extrabold text-[#2D3129]">
-                                â‚¹{product.expectedPrice}
+                                ₹{product.expectedPrice}
                               </span>
                               <span className="text-xs text-[#827D6B] font-medium">
                                 / {product.unit}
                               </span>
                               {product.suggestedPriceMax && (
                                 <span className="text-[10px] text-[#827D6B] line-through">
-                                  Mandi â‚¹{product.suggestedPriceMax}
+                                  Mandi ₹{product.suggestedPriceMax}
                                 </span>
                               )}
                             </div>
@@ -697,7 +697,7 @@ export const SearchEngineModal: React.FC<SearchEngineModalProps> = ({
                           <h4 className="text-sm font-bold text-[#2D3129]">{farmer.name}</h4>
                           {farmer.kycVerified && (
                             <span className="w-4 h-4 rounded-full bg-[#4A6741] text-white flex items-center justify-center text-[10px]" title="KYC Verified Farmer">
-                              âœ“
+                              ✓
                             </span>
                           )}
                         </div>
@@ -709,12 +709,12 @@ export const SearchEngineModal: React.FC<SearchEngineModalProps> = ({
 
                         {farmer.fpoAffiliation && (
                           <span className="inline-block px-2 py-0.5 bg-[#F2EFE6] text-[#2D3129] text-[10px] font-semibold rounded-full mt-1 border border-[#E6E2D3]">
-                            ðŸ›ï¸ {farmer.fpoAffiliation}
+                            🏛️ {farmer.fpoAffiliation}
                           </span>
                         )}
 
                         <div className="text-[11px] text-[#4A6741] font-medium pt-1">
-                          ðŸŒ¾ Land: {farmer.landSizeAcres || 5} Acres â€¢ Direct Gate Dispatch
+                          🌾 Land: {farmer.landSizeAcres || 5} Acres • Direct Gate Dispatch
                         </div>
                       </div>
                     </div>
@@ -762,7 +762,7 @@ export const SearchEngineModal: React.FC<SearchEngineModalProps> = ({
                         </div>
                         <h4 className="text-sm font-bold text-[#2D3129] mt-0.5">{item.name}</h4>
                         <p className="text-xs text-[#827D6B]">
-                          Farmer: <strong>{item.farmerName}</strong> â€¢ Quality: <strong>{item.quality}</strong> â€¢ Harvested: <strong>{item.harvestDate}</strong>
+                          Farmer: <strong>{item.farmerName}</strong> • Quality: <strong>{item.quality}</strong> • Harvested: <strong>{item.harvestDate}</strong>
                         </p>
                       </div>
                     </div>
@@ -805,14 +805,14 @@ export const SearchEngineModal: React.FC<SearchEngineModalProps> = ({
                         <p className="text-xs text-[#827D6B]">{room.location}</p>
                       </div>
                       <span className="text-xs font-bold text-[#4A6741] px-2 py-1 bg-[#E6F0E4] rounded-xl">
-                        â˜€ï¸ 100% Solar Active
+                        ☀️ 100% Solar Active
                       </span>
                     </div>
 
                     <div className="grid grid-cols-3 gap-2 p-2.5 bg-[#F2EFE6] rounded-2xl text-center text-xs">
                       <div>
                         <span className="text-[10px] text-[#827D6B] block">Temp</span>
-                        <strong className="text-[#2D3129] font-mono text-xs">{room.currentTempCelsius}Â°C</strong>
+                        <strong className="text-[#2D3129] font-mono text-xs">{room.currentTempCelsius}°C</strong>
                       </div>
                       <div>
                         <span className="text-[10px] text-[#827D6B] block">Humidity</span>
@@ -877,28 +877,28 @@ export const SearchEngineModal: React.FC<SearchEngineModalProps> = ({
                               : 'bg-[#F2EFE6] text-[#2D3129]'
                           }`}
                         >
-                          {mandi.trend === 'UP' ? 'ðŸ“ˆ Rising Demand' : mandi.trend === 'DOWN' ? 'ðŸ“‰ Surplus Supply' : 'âš–ï¸ Stable'}
+                          {mandi.trend === 'UP' ? '📈 Rising Demand' : mandi.trend === 'DOWN' ? '📉 Surplus Supply' : '⚖️ Stable'}
                         </span>
                       </div>
 
                       <div className="grid grid-cols-3 gap-1.5 p-2 bg-[#F2EFE6] rounded-2xl text-center text-xs">
                         <div>
                           <span className="text-[9px] text-[#827D6B] block">APMC Mandi</span>
-                          <strong className="text-[#827D6B] font-mono">â‚¹{mandi.mandiPrice}</strong>
+                          <strong className="text-[#827D6B] font-mono">₹{mandi.mandiPrice}</strong>
                         </div>
                         <div className="bg-white rounded-xl p-1 shadow-xs border border-[#E6E2D3]">
                           <span className="text-[9px] text-[#4A6741] font-bold block">Farmer Direct</span>
-                          <strong className="text-[#4A6741] font-bold font-mono">â‚¹{mandi.farmerGatePrice}</strong>
+                          <strong className="text-[#4A6741] font-bold font-mono">₹{mandi.farmerGatePrice}</strong>
                         </div>
                         <div>
                           <span className="text-[9px] text-[#827D6B] block">City Retail</span>
-                          <strong className="text-[#D97757] font-mono">â‚¹{mandi.consumerDirectPrice}</strong>
+                          <strong className="text-[#D97757] font-mono">₹{mandi.consumerDirectPrice}</strong>
                         </div>
                       </div>
 
                       <div className="flex items-center justify-between text-[11px] text-[#4A6741] font-semibold pt-1">
-                        <span>+â‚¹{farmerPremium} extra profit for farmer</span>
-                        <span className="text-[#D97757]">Save â‚¹{consumerSavings} vs retail</span>
+                        <span>+₹{farmerPremium} extra profit for farmer</span>
+                        <span className="text-[#D97757]">Save ₹{consumerSavings} vs retail</span>
                       </div>
                     </div>
                   );
@@ -915,10 +915,10 @@ export const SearchEngineModal: React.FC<SearchEngineModalProps> = ({
               </div>
               <div>
                 <h4 className="text-base font-bold text-[#2D3129]">
-                  {language === 'ta' ? 'à®¤à¯‡à®Ÿà®²à¯ à®®à¯à®Ÿà®¿à®µà¯à®•à®³à¯ à®Žà®¤à¯à®µà¯à®®à¯ à®•à®¿à®Ÿà¯ˆà®•à¯à®•à®µà®¿à®²à¯à®²à¯ˆ' : language === 'hi' ? 'à¤•à¥‹à¤ˆ à¤ªà¤°à¤¿à¤£à¤¾à¤® à¤¨à¤¹à¥€à¤‚ à¤®à¤¿à¤²à¤¾' : 'No agricultural listings found'}
+                  {language === 'ta' ? 'தேடல் முடிவுகள் எதுவும் கிடைக்கவில்லை' : language === 'hi' ? 'कोई परिणाम नहीं मिला' : 'No agricultural listings found'}
                 </h4>
                 <p className="text-xs text-[#827D6B] mt-1 max-w-sm mx-auto">
-                  Try searching with vernacular terms (e.g. &quot;à®¤à®•à¯à®•à®¾à®³à®¿&quot;, &quot;tomato&quot;, &quot;à®ªà®µà®¾à®©à®¿ à®¨à¯†à®²à¯&quot;, &quot;Muthusamy&quot;, or batch &quot;BATCH-TM-2026-089&quot;).
+                  Try searching with vernacular terms (e.g. &quot;தக்காளி&quot;, &quot;tomato&quot;, &quot;பவானி நெல்&quot;, &quot;Muthusamy&quot;, or batch &quot;BATCH-TM-2026-089&quot;).
                 </p>
               </div>
 
@@ -946,7 +946,7 @@ export const SearchEngineModal: React.FC<SearchEngineModalProps> = ({
             <span>
               Showing <strong className="text-[#2D3129]">{results.totalMatches}</strong> total matched agricultural items
             </span>
-            <span className="hidden sm:inline">â€¢</span>
+            <span className="hidden sm:inline">•</span>
             <span className="hidden sm:inline">Press <kbd className="px-1.5 py-0.5 bg-white rounded border border-[#E6E2D3] font-mono text-[10px]">ESC</kbd> to close</span>
           </div>
 
@@ -964,4 +964,3 @@ export const SearchEngineModal: React.FC<SearchEngineModalProps> = ({
     </div>
   );
 };
-

@@ -213,14 +213,14 @@ export const IVRSimulatorModal: React.FC<IVRSimulatorModalProps> = ({
 
             {currentResponse?.actionResult && (
               <div className="mt-2 p-2 bg-[#4A6741]/40 border border-[#4A6741]/50 rounded-xl text-xs text-[#E6F0E4] font-semibold">
-                âœ“ {currentResponse.actionResult}
+                ✓ {currentResponse.actionResult}
               </div>
             )}
 
             {callActive && (
               <div className="flex items-center justify-between pt-2 border-t border-[#4A6741]/20 text-[10px] text-[#827D6B]">
-                <span>Language: {activeLang === 'ta' ? 'à®¤à®®à®¿à®´à¯' : activeLang === 'hi' ? 'à¤¹à¤¿à¤¨à¥à¤¦à¥€' : 'English'}</span>
-                <span>Keys Pressed: [{keyLog.join(' â†’ ')}]</span>
+                <span>Language: {activeLang === 'ta' ? 'தமிழ்' : activeLang === 'hi' ? 'हिन्दी' : 'English'}</span>
+                <span>Keys Pressed: [{keyLog.join(' → ')}]</span>
               </div>
             )}
           </div>
@@ -297,4 +297,3 @@ export const IVRSimulatorModal: React.FC<IVRSimulatorModalProps> = ({
     </div>
   );
 };
-

@@ -97,7 +97,7 @@ export const Header: React.FC<HeaderProps> = ({
           <span className="text-[#F2EFE6]">100% Direct Farm-to-Customer Connectivity</span>
         </div>
         <div className="w-full sm:w-auto text-center sm:text-left font-semibold text-white">
-          ðŸŒ¾ â€œ{t.tagline}â€
+          🌾 “{t.tagline}”
         </div>
         <div className="hidden md:flex items-center gap-4 text-xs text-[#F2EFE6]">
           <button
@@ -128,9 +128,9 @@ export const Header: React.FC<HeaderProps> = ({
               </div>
               <p className="text-[11px] sm:text-xs text-[#827D6B] font-medium">
                 {currentLanguage === 'ta'
-                  ? 'à®µà®¿à®µà®šà®¾à®¯à®¿ - à®¨à¯à®•à®°à¯à®µà¯‹à®°à¯ à®¨à¯‡à®°à®Ÿà®¿ à®šà®¨à¯à®¤à¯ˆ'
+                  ? 'விவசாயி - நுகர்வோர் நேரடி சந்தை'
                   : currentLanguage === 'hi'
-                  ? 'à¤¸à¥€à¤§à¤¾ à¤•à¤¿à¤¸à¤¾à¤¨-à¤—à¥à¤°à¤¾à¤¹à¤• à¤•à¥ƒà¤·à¤¿ à¤¬à¤¾à¤œà¤¾à¤°'
+                  ? 'सीधा किसान-ग्राहक कृषि बाजार'
                   : 'Direct Agricultural Marketplace'}
               </p>
             </div>
@@ -146,15 +146,15 @@ export const Header: React.FC<HeaderProps> = ({
                 <Search className="w-4 h-4 text-[#4A6741] group-hover:scale-110 transition-transform shrink-0" />
                 <span className="truncate">
                   {currentLanguage === 'ta'
-                    ? 'à®ªà®¯à®¿à®°à¯à®•à®³à¯, à®¨à¯†à®²à¯, à®¤à®•à¯à®•à®¾à®³à®¿, QR à®ªà¯‡à®Ÿà¯à®šà¯ à®¤à¯‡à®Ÿà®µà¯à®®à¯...'
+                    ? 'பயிர்கள், நெல், தக்காளி, QR பேட்ச் தேடவும்...'
                     : currentLanguage === 'hi'
-                    ? 'à¤«à¤¸à¤²à¥‡à¤‚, à¤§à¤¾à¤¨, à¤Ÿà¤®à¤¾à¤Ÿà¤°, à¤®à¤‚à¤¡à¥€ à¤­à¤¾à¤µ à¤–à¥‹à¤œà¥‡à¤‚...'
+                    ? 'फसलें, धान, टमाटर, मंडी भाव खोजें...'
                     : 'Search crops, grains, QR batches, cold rooms...'}
                 </span>
               </div>
               <div className="flex items-center gap-1 shrink-0 ml-2">
                 <kbd className="px-1.5 py-0.5 bg-white rounded-md border border-[#E6E2D3] font-mono text-[10px] font-bold text-[#2D3129] shadow-2xs">
-                  âŒ˜K
+                  ⌘K
                 </kbd>
               </div>
             </button>
@@ -180,9 +180,9 @@ export const Header: React.FC<HeaderProps> = ({
                     ? 'bg-white text-[#2D3129] shadow-xs'
                     : 'text-[#827D6B] hover:text-[#2D3129]'
                 }`}
-                title="à®¤à®®à®¿à®´à¯"
+                title="தமிழ்"
               >
-                à®¤à®®à®¿à®´à¯
+                தமிழ்
               </button>
               <button
                 onClick={() => onLanguageChange('en')}
@@ -202,9 +202,9 @@ export const Header: React.FC<HeaderProps> = ({
                     ? 'bg-white text-[#2D3129] shadow-xs'
                     : 'text-[#827D6B] hover:text-[#2D3129]'
                 }`}
-                title="à¤¹à¤¿à¤¨à¥à¤¦à¥€"
+                title="हिन्दी"
               >
-                à¤¹à¤¿à¤¨à¥à¤¦à¥€
+                हिन्दी
               </button>
             </div>
 
@@ -214,7 +214,7 @@ export const Header: React.FC<HeaderProps> = ({
               className="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-semibold rounded-full bg-[#F2EFE6] text-[#2D3129] border border-[#E6E2D3] hover:bg-[#EAE6DA] transition-colors"
             >
               <PhoneCall className="w-3.5 h-3.5 text-[#D97757]" />
-              <span>{currentLanguage === 'ta' ? 'IVR à®ªà¯‹à®©à¯' : currentLanguage === 'hi' ? 'IVR à¤«à¥‹à¤¨' : 'IVR Voice Demo'}</span>
+              <span>{currentLanguage === 'ta' ? 'IVR போன்' : currentLanguage === 'hi' ? 'IVR फोन' : 'IVR Voice Demo'}</span>
             </button>
 
             {/* Traceability Scan */}
@@ -222,7 +222,7 @@ export const Header: React.FC<HeaderProps> = ({
               onClick={onOpenTraceabilityScan}
               className="hidden md:inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-semibold rounded-full bg-[#F2EFE6] text-[#2D3129] border border-[#E6E2D3] hover:bg-[#EAE6DA] transition-colors"
             >
-              <span>ðŸ” {currentLanguage === 'ta' ? 'QR à®†à®¯à¯à®µà¯' : currentLanguage === 'hi' ? 'QR à¤¸à¥à¤•à¥ˆà¤¨' : 'Scan QR'}</span>
+              <span>🔍 {currentLanguage === 'ta' ? 'QR ஆய்வு' : currentLanguage === 'hi' ? 'QR स्कैन' : 'Scan QR'}</span>
             </button>
 
             {/* Notification Bell with Dropdown */}
@@ -244,7 +244,7 @@ export const Header: React.FC<HeaderProps> = ({
                 <div className="absolute right-0 mt-2 w-80 sm:w-96 bg-white rounded-3xl shadow-xl border border-[#E6E2D3] p-3.5 z-50 animate-in fade-in slide-in-from-top-2 duration-150">
                   <div className="flex items-center justify-between pb-2 border-b border-[#E6E2D3] mb-2">
                     <span className="text-xs font-bold text-[#2D3129]">
-                      {currentLanguage === 'ta' ? 'à®…à®±à®¿à®µà®¿à®ªà¯à®ªà¯à®•à®³à¯' : currentLanguage === 'hi' ? 'à¤…à¤§à¤¿à¤¸à¥‚à¤šà¤¨à¤¾à¤à¤‚' : 'Notifications'} ({notifications.length})
+                      {currentLanguage === 'ta' ? 'அறிவிப்புகள்' : currentLanguage === 'hi' ? 'अधिसूचनाएं' : 'Notifications'} ({notifications.length})
                     </span>
                     <button
                       onClick={() => {
@@ -253,7 +253,7 @@ export const Header: React.FC<HeaderProps> = ({
                       }}
                       className="text-[11px] text-[#4A6741] hover:underline font-semibold"
                     >
-                      {currentLanguage === 'ta' ? 'à®…à®©à¯ˆà®¤à¯à®¤à¯à®®à¯ à®ªà®Ÿà®¿à®¤à¯à®¤à®¤à®¾à®• à®•à¯à®±à®¿à®•à¯à®•' : currentLanguage === 'hi' ? 'à¤¸à¤­à¥€ à¤ªà¤¢à¤¼à¤¾ à¤¹à¥à¤† à¤®à¤¾à¤°à¥à¤• à¤•à¤°à¥‡à¤‚' : 'Mark all read'}
+                      {currentLanguage === 'ta' ? 'அனைத்தும் படித்ததாக குறிக்க' : currentLanguage === 'hi' ? 'सभी पढ़ा हुआ मार्क करें' : 'Mark all read'}
                     </button>
                   </div>
                   <div className="max-h-72 overflow-y-auto divide-y divide-[#F2EFE6]">
@@ -319,7 +319,7 @@ export const Header: React.FC<HeaderProps> = ({
                               +91 {currentUser.phone}
                             </div>
                             <div className="text-[10px] text-[#827D6B] mt-0.5">
-                              ðŸ“ {currentUser.location || 'Coimbatore, Tamil Nadu'}
+                              📍 {currentUser.location || 'Coimbatore, Tamil Nadu'}
                             </div>
                           </div>
                           <span className="px-2 py-0.5 bg-white rounded-full text-[10px] font-bold text-[#4A6741] border border-[#E6E2D3] shrink-0">
@@ -423,7 +423,7 @@ export const Header: React.FC<HeaderProps> = ({
                             <span>{t.logoutAction || 'Log Out'}</span>
                           </div>
                           <span className="text-[10px] text-[#827D6B] font-normal">
-                            {currentLanguage === 'ta' ? 'à®µà¯†à®³à®¿à®¯à¯‡à®±à¯' : currentLanguage === 'hi' ? 'à¤²à¥‰à¤— à¤†à¤‰à¤Ÿ' : 'Sign out'}
+                            {currentLanguage === 'ta' ? 'வெளியேறு' : currentLanguage === 'hi' ? 'लॉग आउट' : 'Sign out'}
                           </span>
                         </button>
 
@@ -489,4 +489,3 @@ export const Header: React.FC<HeaderProps> = ({
     </header>
   );
 };
-

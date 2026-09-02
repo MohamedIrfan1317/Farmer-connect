@@ -81,13 +81,13 @@ export const FarmerPriceAssistant: React.FC<FarmerPriceAssistantProps> = ({ lang
                       </span>
                     </td>
                     <td className="py-3 font-mono text-[#827D6B]">
-                      â‚¹{trend.mandiPriceGovt}/{trend.unit}
+                      ₹{trend.mandiPriceGovt}/{trend.unit}
                     </td>
                     <td className="py-3 font-mono font-bold text-[#2D3129]">
-                      â‚¹{trend.currentAvgPrice}/{trend.unit}
+                      ₹{trend.currentAvgPrice}/{trend.unit}
                     </td>
                     <td className="py-3 font-mono text-[#4A6741] font-semibold">
-                      â‚¹{trend.suggestedSellingRange.min} â€“ â‚¹{trend.suggestedSellingRange.max}
+                      ₹{trend.suggestedSellingRange.min} – ₹{trend.suggestedSellingRange.max}
                     </td>
                     <td className="py-3">
                       <span className="inline-flex items-center gap-1 px-2.5 py-0.5 bg-[#E6F0E4] text-[#4A6741] rounded-md font-bold text-[11px] border border-[#C5D9C1]">
@@ -206,7 +206,7 @@ export const FarmerPriceAssistant: React.FC<FarmerPriceAssistantProps> = ({ lang
                 </span>
               </div>
               <div className="text-[10px] text-[#2D3129] mt-1.5 font-medium bg-[#F2EFE6] px-2.5 py-1 rounded-lg border border-[#E6E2D3] inline-block">
-                ðŸ“¦ {stop.itemsSummary}
+                📦 {stop.itemsSummary}
               </div>
             </div>
           ))}
@@ -215,4 +215,3 @@ export const FarmerPriceAssistant: React.FC<FarmerPriceAssistantProps> = ({ lang
     </div>
   );
 };
-

@@ -36,7 +36,7 @@ export function App() {
   const [isSearchOpen, setIsSearchOpen] = useState(false);
   const [searchInitialQuery, setSearchInitialQuery] = useState('');
 
-  // Global Keyboard Shortcut (âŒ˜K, Ctrl+K, or /) to trigger Search Engine
+  // Global Keyboard Shortcut (⌘K, Ctrl+K, or /) to trigger Search Engine
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
@@ -227,7 +227,7 @@ export function App() {
           <button
             onClick={() => handleOpenSearchWithQuery('')}
             className="p-2 bg-[#4A6741] hover:bg-[#3D5635] text-white rounded-full font-bold shadow-xs transition-transform hover:scale-105 ml-1"
-            title="Open Agricultural Search Engine (âŒ˜K)"
+            title="Open Agricultural Search Engine (⌘K)"
           >
             <Search className="w-4 h-4" />
           </button>
@@ -266,10 +266,10 @@ export function App() {
           <div>
             <div className="flex items-center justify-center md:justify-start gap-2 text-[#2D3129] font-bold text-sm">
               <Sprout className="w-4 h-4 text-[#4A6741]" />
-              <span>FarmerConnect â€“ Direct Agricultural Marketplace</span>
+              <span>FarmerConnect – Direct Agricultural Marketplace</span>
             </div>
             <p className="mt-1 text-[#827D6B]">
-              â€œ{t.tagline}â€
+              “{t.tagline}”
             </p>
           </div>
 
@@ -286,7 +286,7 @@ export function App() {
               onClick={() => setIsLanguageModalOpen(true)}
               className="text-[#2D3129] hover:text-[#4A6741] font-medium underline"
             >
-              ðŸŒ Language: {language === 'ta' ? 'à®¤à®®à®¿à®´à¯' : language === 'hi' ? 'à¤¹à¤¿à¤¨à¥à¤¦à¥€' : 'English'}
+              🌐 Language: {language === 'ta' ? 'தமிழ்' : language === 'hi' ? 'हिन्दी' : 'English'}
             </button>
 
             <button
@@ -307,7 +307,7 @@ export function App() {
               onClick={() => setIsIVRModalOpen(true)}
               className="text-[#D97757] hover:text-[#BF5E3E] font-mono font-bold"
             >
-              ðŸ“ž Toll-Free: 1800-425-3276
+              📞 Toll-Free: 1800-425-3276
             </button>
           </div>
         </div>
@@ -374,4 +374,3 @@ export function App() {
 }
 
 export default App;
-

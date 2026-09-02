@@ -97,9 +97,9 @@ export const PaddyToRiceModal: React.FC<PaddyToRiceModalProps> = ({
 
         {/* Core Value-Addition Explainer Note */}
         <div className="p-3.5 bg-amber-50/80 border border-amber-200 rounded-2xl text-xs text-amber-950 flex items-start gap-2.5 mb-6">
-          <span className="text-base">ðŸ’¡</span>
+          <span className="text-base">💡</span>
           <div>
-            <strong>Smart Farmer Strategy:</strong> You do not need to mill your entire paddy harvest. Mill only a selected batch (e.g. 10â€“25 bags) to supply local grocery and bulk customers at retail rates, while keeping the rest in safe storage.
+            <strong>Smart Farmer Strategy:</strong> You do not need to mill your entire paddy harvest. Mill only a selected batch (e.g. 10–25 bags) to supply local grocery and bulk customers at retail rates, while keeping the rest in safe storage.
           </div>
         </div>
 
@@ -119,7 +119,7 @@ export const PaddyToRiceModal: React.FC<PaddyToRiceModalProps> = ({
             >
               {paddyProducts.map((p) => (
                 <option key={p.id} value={p.id}>
-                  {p.name} â€” {p.quantity} {p.unit} available (Batch: {p.batchId})
+                  {p.name} — {p.quantity} {p.unit} available (Batch: {p.batchId})
                 </option>
               ))}
             </select>
@@ -179,7 +179,7 @@ export const PaddyToRiceModal: React.FC<PaddyToRiceModalProps> = ({
                 {t.riceSellingPrice}
               </label>
               <div className="relative">
-                <span className="absolute left-3 top-2.5 text-stone-500 font-bold text-sm">â‚¹</span>
+                <span className="absolute left-3 top-2.5 text-stone-500 font-bold text-sm">₹</span>
                 <input
                   type="number"
                   min={20}
@@ -219,7 +219,7 @@ export const PaddyToRiceModal: React.FC<PaddyToRiceModalProps> = ({
             <div className="text-right">
               <span className="text-stone-500 block">Estimated Profit Gain:</span>
               <strong className="text-emerald-700 text-sm font-bold">
-                +â‚¹{estimatedProfitBoost.toLocaleString('en-IN')} extra
+                +₹{estimatedProfitBoost.toLocaleString('en-IN')} extra
               </strong>
             </div>
           </div>
@@ -247,4 +247,3 @@ export const PaddyToRiceModal: React.FC<PaddyToRiceModalProps> = ({
     </div>
   );
 };
-

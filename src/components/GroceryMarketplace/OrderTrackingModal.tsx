@@ -82,7 +82,7 @@ export const OrderTrackingModal: React.FC<OrderTrackingModalProps> = ({
                 {t.farmerDetails}
               </span>
               <span className="font-bold text-[#2D3129] block">{order.farmerName}</span>
-              <span className="text-[11px] text-[#827D6B]">ðŸ“ {order.farmerLocation}</span>
+              <span className="text-[11px] text-[#827D6B]">📍 {order.farmerLocation}</span>
             </div>
 
             <div>
@@ -95,10 +95,10 @@ export const OrderTrackingModal: React.FC<OrderTrackingModalProps> = ({
 
             <div>
               <span className="text-[#827D6B] block text-[10px] uppercase font-bold">
-                {language === 'ta' ? 'à®®à¯Šà®¤à¯à®¤ à®¤à¯Šà®•à¯ˆ' : language === 'hi' ? 'à¤•à¥à¤² à¤°à¤¾à¤¶à¤¿' : 'Total Amount'}
+                {language === 'ta' ? 'மொத்த தொகை' : language === 'hi' ? 'कुल राशि' : 'Total Amount'}
               </span>
               <span className="font-extrabold text-[#4A6741] font-mono text-sm block">
-                â‚¹{order.totalAmount}
+                ₹{order.totalAmount}
               </span>
               <span className="text-[10px] text-[#827D6B]">Direct Zero Commission</span>
             </div>
@@ -133,9 +133,9 @@ export const OrderTrackingModal: React.FC<OrderTrackingModalProps> = ({
           <div className="bg-white rounded-2xl border border-[#E6E2D3] p-4 sm:p-5 space-y-3">
             <h4 className="text-xs font-bold text-[#827D6B] uppercase tracking-wider">
               {language === 'ta'
-                ? 'à®†à®°à¯à®Ÿà®°à¯ à®šà¯†à®¯à¯à®¯à®ªà¯à®ªà®Ÿà¯à®Ÿ à®ªà¯Šà®°à¯à®Ÿà¯à®•à®³à¯'
+                ? 'ஆர்டர் செய்யப்பட்ட பொருட்கள்'
                 : language === 'hi'
-                ? 'à¤‘à¤°à¥à¤¡à¤° à¤•à¥€ à¤—à¤ˆ à¤«à¤¸à¤²à¥‡à¤‚'
+                ? 'ऑर्डर की गई फसलें'
                 : 'Items In This Order'}
             </h4>
 
@@ -149,17 +149,17 @@ export const OrderTrackingModal: React.FC<OrderTrackingModalProps> = ({
                     <div>
                       <div className="font-bold text-[#2D3129]">{item.productName}</div>
                       <div className="text-[11px] text-[#827D6B]">
-                        Category: {item.category} â€¢ Farmer: {item.farmerName}
+                        Category: {item.category} • Farmer: {item.farmerName}
                       </div>
                     </div>
                   </div>
 
                   <div className="text-right">
                     <div className="font-bold text-[#2D3129] font-mono">
-                      {item.quantity} {item.unit} Ã— â‚¹{item.unitPrice}
+                      {item.quantity} {item.unit} × ₹{item.unitPrice}
                     </div>
                     <div className="font-extrabold text-[#4A6741] font-mono">
-                      â‚¹{item.totalPrice}
+                      ₹{item.totalPrice}
                     </div>
                   </div>
                 </div>
@@ -174,9 +174,9 @@ export const OrderTrackingModal: React.FC<OrderTrackingModalProps> = ({
             <ShieldCheck className="w-4 h-4 text-[#4A6741]" />
             <span>
               {language === 'ta'
-                ? '100% à®ªà®£à¯à®£à¯ˆ à®‰à®¤à¯à®¤à®°à®µà®¾à®¤à®®à¯ & à®¨à¯‡à®°à®Ÿà®¿ à®•à¯Šà®Ÿà¯à®ªà¯à®ªà®©à®µà¯'
+                ? '100% பண்ணை உத்தரவாதம் & நேரடி கொடுப்பனவு'
                 : language === 'hi'
-                ? '100% à¤ªà¥à¤°à¤¤à¥à¤¯à¤•à¥à¤· à¤–à¥‡à¤¤ à¤—à¤¾à¤°à¤‚à¤Ÿà¥€'
+                ? '100% प्रत्यक्ष खेत गारंटी'
                 : '100% Farm Fresh Guarantee & Direct Settlement'}
             </span>
           </div>
@@ -192,4 +192,3 @@ export const OrderTrackingModal: React.FC<OrderTrackingModalProps> = ({
     </div>
   );
 };
-

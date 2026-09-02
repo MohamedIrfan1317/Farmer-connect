@@ -93,8 +93,8 @@ export const BulkMarketplace: React.FC<BulkMarketplaceProps> = ({
         p.farmerDistrict,
         p.batchId,
         p.category,
-        p.organic ? 'organic à®‡à®¯à®±à¯à®•à¯ˆ à¤œà¥ˆà¤µà¤¿à¤•' : '',
-        p.storageRequired ? 'cold solar à®•à¯à®³à®¿à®°à¯' : '',
+        p.organic ? 'organic இயற்கை जैविक' : '',
+        p.storageRequired ? 'cold solar குளிர்' : '',
       ]
         .join(' ')
         .toLowerCase()
@@ -148,7 +148,7 @@ export const BulkMarketplace: React.FC<BulkMarketplaceProps> = ({
       farmerPhone: currentUser?.phone || '9894455667',
       offeredPrice: counterPrice,
       offeredQuantity: activeNegotiationRfq.quantityRequired,
-      message: `Buyer counter offer: â‚¹${counterPrice}/${activeNegotiationRfq.unit}. ${counterNote}`,
+      message: `Buyer counter offer: ₹${counterPrice}/${activeNegotiationRfq.unit}. ${counterNote}`,
       status: 'COUNTERED',
     });
 
@@ -242,7 +242,7 @@ export const BulkMarketplace: React.FC<BulkMarketplaceProps> = ({
             <p className="mt-1 leading-relaxed text-[#2D3129]">
               Raw paddy and raw wheat cannot be purchased by commercial bulk buyers to protect local food security and household availability.
               <strong className="block mt-1 text-[#4A6741]">
-                âœ“ Available Alternative: Processed Rice (Ponni, Basmati, Sona Masoori) and other wholesale farm produce are fully open for bulk procurement.
+                ✓ Available Alternative: Processed Rice (Ponni, Basmati, Sona Masoori) and other wholesale farm produce are fully open for bulk procurement.
               </strong>
             </p>
           </div>
@@ -296,14 +296,14 @@ export const BulkMarketplace: React.FC<BulkMarketplaceProps> = ({
                       />
                       <div className="absolute top-2.5 left-2.5">
                         <span className="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-[#4A6741] text-white shadow-xs">
-                          {product.quality} â€¢ {product.category}
+                          {product.quality} • {product.category}
                         </span>
                       </div>
 
                       <div className="absolute bottom-2.5 right-2.5 bg-white/95 backdrop-blur-xs px-3 py-1 rounded-2xl shadow-xs border border-[#E6E2D3] text-right">
                         <span className="text-xs text-[#827D6B] block font-medium">Wholesale Rate</span>
                         <span className="text-base font-black text-[#4A6741] font-mono">
-                          â‚¹{product.expectedPrice}/{product.unit}
+                          ₹{product.expectedPrice}/{product.unit}
                         </span>
                       </div>
                     </div>
@@ -314,7 +314,7 @@ export const BulkMarketplace: React.FC<BulkMarketplaceProps> = ({
                       </h4>
                       <div className="flex items-center gap-1 text-[11px] text-[#827D6B]">
                         <MapPin className="w-3.5 h-3.5 text-[#827D6B]" />
-                        <span>{product.farmerLocation} â€¢ Farmer: {product.farmerName}</span>
+                        <span>{product.farmerLocation} • Farmer: {product.farmerName}</span>
                       </div>
 
                       <div className="grid grid-cols-2 gap-2 pt-2 border-t border-[#E6E2D3] text-xs">
@@ -327,7 +327,7 @@ export const BulkMarketplace: React.FC<BulkMarketplaceProps> = ({
                         <div>
                           <span className="text-[#827D6B] text-[10px] block font-semibold">Est. Lot Value</span>
                           <strong className="text-[#4A6741] text-sm font-mono">
-                            â‚¹{(product.quantity * product.expectedPrice).toLocaleString('en-IN')}
+                            ₹{(product.quantity * product.expectedPrice).toLocaleString('en-IN')}
                           </strong>
                         </div>
                       </div>
@@ -403,10 +403,10 @@ export const BulkMarketplace: React.FC<BulkMarketplaceProps> = ({
                       Target Budget
                     </span>
                     <strong className="text-[#2D3129] text-sm font-mono">
-                      â‚¹{rfq.targetPricePerUnit}/{rfq.unit}
+                      ₹{rfq.targetPricePerUnit}/{rfq.unit}
                     </strong>
                     <span className="text-[11px] text-[#827D6B] block">
-                      Total: â‚¹{(rfq.quantityRequired * rfq.targetPricePerUnit).toLocaleString('en-IN')}
+                      Total: ₹{(rfq.quantityRequired * rfq.targetPricePerUnit).toLocaleString('en-IN')}
                     </span>
                   </div>
 
@@ -452,7 +452,7 @@ export const BulkMarketplace: React.FC<BulkMarketplaceProps> = ({
                             <div className="text-right font-mono">
                               <span className="text-[#827D6B] text-[10px] block">Offered Rate</span>
                               <strong className="text-sm font-bold text-[#4A6741]">
-                                â‚¹{offer.offeredPrice}/{rfq.unit}
+                                ₹{offer.offeredPrice}/{rfq.unit}
                               </strong>
                             </div>
 
@@ -476,7 +476,7 @@ export const BulkMarketplace: React.FC<BulkMarketplaceProps> = ({
                               </div>
                             ) : (
                               <span className="px-3 py-1 bg-[#E6F0E4] text-[#4A6741] rounded-2xl font-bold text-xs border border-[#C5D9C1]">
-                                âœ“ Deal Confirmed
+                                ✓ Deal Confirmed
                               </span>
                             )}
                           </div>
@@ -565,7 +565,7 @@ export const BulkMarketplace: React.FC<BulkMarketplaceProps> = ({
               <div className="grid grid-cols-2 gap-2">
                 <div>
                   <label className="block text-xs font-bold text-[#2D3129] mb-1">
-                    Target Budget (â‚¹/{rfqUnit})
+                    Target Budget (₹/{rfqUnit})
                   </label>
                   <input
                     type="number"
@@ -645,7 +645,7 @@ export const BulkMarketplace: React.FC<BulkMarketplaceProps> = ({
             <form onSubmit={handleCounterOffer} className="mt-4 space-y-3">
               <div>
                 <label className="block text-xs font-bold text-[#2D3129] mb-1">
-                  Proposed Counter Price (â‚¹/{activeNegotiationRfq.unit})
+                  Proposed Counter Price (₹/{activeNegotiationRfq.unit})
                 </label>
                 <input
                   type="number"
@@ -688,4 +688,3 @@ export const BulkMarketplace: React.FC<BulkMarketplaceProps> = ({
     </div>
   );
 };
-

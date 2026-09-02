@@ -32,7 +32,7 @@ export const LanguageSelectorModal: React.FC<LanguageSelectorModalProps> = ({
           Choose your preferred language
         </h2>
         <p className="text-sm sm:text-base text-[#827D6B] mt-2 max-w-sm mx-auto">
-          à®‰à®™à¯à®•à®³à¯ à®¤à®¾à®¯à¯à®®à¯Šà®´à®¿à®¯à¯ˆà®¤à¯ à®¤à¯‡à®°à¯à®¨à¯à®¤à¯†à®Ÿà¯à®•à¯à®•à®µà¯à®®à¯ / à¤…à¤ªà¤¨à¥€ à¤­à¤¾à¤·à¤¾ à¤šà¥à¤¨à¥‡à¤‚
+          உங்கள் தாய்மொழியைத் தேர்ந்தெடுக்கவும் / अपनी भाषा चुनें
         </p>
 
         <div className="grid grid-cols-1 gap-3.5 mt-8">
@@ -46,10 +46,10 @@ export const LanguageSelectorModal: React.FC<LanguageSelectorModalProps> = ({
             }`}
           >
             <div className="flex items-center gap-3.5">
-              <span className="text-2xl">ðŸŒ¾</span>
+              <span className="text-2xl">🌾</span>
               <div>
-                <div className="text-lg font-bold text-[#2D3129]">à®¤à®®à®¿à®´à¯ (Tamil)</div>
-                <div className="text-xs text-[#827D6B]">à®µà®¿à®µà®šà®¾à®¯à®¿à®•à®³à¯ & à®µà®¾à®Ÿà®¿à®•à¯à®•à¯ˆà®¯à®¾à®³à®°à¯à®•à®³à¯</div>
+                <div className="text-lg font-bold text-[#2D3129]">தமிழ் (Tamil)</div>
+                <div className="text-xs text-[#827D6B]">விவசாயிகள் & வாடிக்கையாளர்கள்</div>
               </div>
             </div>
             {currentLanguage === 'ta' ? (
@@ -57,7 +57,7 @@ export const LanguageSelectorModal: React.FC<LanguageSelectorModalProps> = ({
                 <Check className="w-4 h-4 stroke-[3]" />
               </span>
             ) : (
-              <span className="text-xs font-semibold text-[#4A6741] group-hover:underline">à®¤à¯‡à®°à¯à®µà¯ à®šà¯†à®¯à¯</span>
+              <span className="text-xs font-semibold text-[#4A6741] group-hover:underline">தேர்வு செய்</span>
             )}
           </button>
 
@@ -71,7 +71,7 @@ export const LanguageSelectorModal: React.FC<LanguageSelectorModalProps> = ({
             }`}
           >
             <div className="flex items-center gap-3.5">
-              <span className="text-2xl">ðŸŒ±</span>
+              <span className="text-2xl">🌱</span>
               <div>
                 <div className="text-lg font-bold text-[#2D3129]">English</div>
                 <div className="text-xs text-[#827D6B]">Direct Farmer-to-Customer Marketplace</div>
@@ -96,10 +96,10 @@ export const LanguageSelectorModal: React.FC<LanguageSelectorModalProps> = ({
             }`}
           >
             <div className="flex items-center gap-3.5">
-              <span className="text-2xl">ðŸšœ</span>
+              <span className="text-2xl">🚜</span>
               <div>
-                <div className="text-lg font-bold text-[#2D3129]">à¤¹à¤¿à¤¨à¥à¤¦à¥€ (Hindi)</div>
-                <div className="text-xs text-[#827D6B]">à¤•à¤¿à¤¸à¤¾à¤¨ à¤”à¤° à¤—à¥à¤°à¤¾à¤¹à¤• à¤®à¤‚à¤š</div>
+                <div className="text-lg font-bold text-[#2D3129]">हिन्दी (Hindi)</div>
+                <div className="text-xs text-[#827D6B]">किसान और ग्राहक मंच</div>
               </div>
             </div>
             {currentLanguage === 'hi' ? (
@@ -107,7 +107,7 @@ export const LanguageSelectorModal: React.FC<LanguageSelectorModalProps> = ({
                 <Check className="w-4 h-4 stroke-[3]" />
               </span>
             ) : (
-              <span className="text-xs font-semibold text-[#4A6741] group-hover:underline">à¤šà¥à¤¨à¥‡à¤‚</span>
+              <span className="text-xs font-semibold text-[#4A6741] group-hover:underline">चुनें</span>
             )}
           </button>
         </div>
@@ -124,4 +124,3 @@ export const LanguageSelectorModal: React.FC<LanguageSelectorModalProps> = ({
     </div>
   );
 };
-

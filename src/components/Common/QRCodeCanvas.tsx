@@ -89,4 +89,3 @@ export const QRCodeCanvas: React.FC<QRCodeProps> = ({ value, size = 160, classNa
     </div>
   );
 };
-

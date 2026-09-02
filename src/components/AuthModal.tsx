@@ -164,7 +164,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({
                   }}
                   className="px-2.5 py-1 text-xs bg-[#E6F0E4] text-[#4A6741] font-semibold rounded-lg hover:bg-[#d8e6d5]"
                 >
-                  ðŸŒ¾ Farmer
+                  🌾 Farmer
                 </button>
                 <button
                   onClick={() => {
@@ -173,7 +173,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({
                   }}
                   className="px-2.5 py-1 text-xs bg-[#FDF0EC] text-[#D97757] font-semibold rounded-lg hover:bg-[#fae4dd]"
                 >
-                  ðŸ›’ Grocery Buyer
+                  🛒 Grocery Buyer
                 </button>
                 <button
                   onClick={() => {
@@ -182,7 +182,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({
                   }}
                   className="px-2.5 py-1 text-xs bg-[#F5F2E9] text-[#2D3129] font-semibold rounded-lg hover:bg-[#ece7d8]"
                 >
-                  ðŸ¢ Bulk Buyer
+                  🏢 Bulk Buyer
                 </button>
               </div>
             </div>
@@ -220,7 +220,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({
                   onClick={() => setOtp('123456')}
                   className="px-3 py-2 text-xs font-semibold bg-[#F5F2E9] text-[#2D3129] rounded-lg hover:bg-[#E6E2D3]"
                 >
-                  âš¡ Auto-fill 123456
+                  ⚡ Auto-fill 123456
                 </button>
               </div>
 
@@ -301,7 +301,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({
               <Building className="w-6 h-6" />
             </div>
             <h3 className="text-lg sm:text-xl font-bold text-[#2D3129]">
-              {language === 'ta' ? 'à®®à¯Šà®¤à¯à®¤ à®µà®£à®¿à®• à®µà®¾à®™à¯à®•à¯à®ªà®µà®°à¯ à®µà®¿à®µà®°à®®à¯' : language === 'hi' ? 'à¤¥à¥‹à¤• à¤–à¤°à¥€à¤¦à¤¾à¤° à¤µà¥à¤¯à¤¾à¤ªà¤¾à¤° à¤µà¤¿à¤µà¤°à¤£' : 'Bulk Buyer Business Profile'}
+              {language === 'ta' ? 'மொத்த வணிக வாங்குபவர் விவரம்' : language === 'hi' ? 'थोक खरीदार व्यापार विवरण' : 'Bulk Buyer Business Profile'}
             </h3>
             <p className="text-xs text-[#827D6B] mt-1">
               Required for commercial procurement and farm direct invoicing
@@ -392,4 +392,3 @@ export const AuthModal: React.FC<AuthModalProps> = ({
     </div>
   );
 };
-

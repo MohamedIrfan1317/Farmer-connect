@@ -83,10 +83,10 @@ export class EligibilityService {
       'kothumai',
       'dhan',
       'gehu',
-      'à®¨à¯†à®²à¯',
-      'à®•à¯‹à®¤à¯à®®à¯ˆ',
-      'à¤§à¤¾à¤¨',
-      'à¤—à¥‡à¤¹à¥‚à¤‚',
+      'நெல்',
+      'கோதுமை',
+      'धान',
+      'गेहूं',
     ];
 
     const matchesRestricted = restrictedKeywords.some((kw) =>
@@ -166,4 +166,3 @@ export class EligibilityService {
     return this.canBuyerAccessProduct(product, buyerRole);
   }
 }
-

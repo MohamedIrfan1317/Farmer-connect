@@ -89,8 +89,8 @@ export const GroceryMarketplace: React.FC<GroceryMarketplaceProps> = ({
               p.farmerDistrict,
               p.batchId,
               p.category,
-              p.organic ? 'organic à®‡à®¯à®±à¯à®•à¯ˆ à¤œà¥ˆà¤µà¤¿à¤•' : '',
-              p.storageRequired ? 'cold solar à®•à¯à®³à®¿à®°à¯' : '',
+              p.organic ? 'organic இயற்கை जैविक' : '',
+              p.storageRequired ? 'cold solar குளிர்' : '',
             ]
               .join(' ')
               .toLowerCase()
@@ -208,7 +208,7 @@ export const GroceryMarketplace: React.FC<GroceryMarketplaceProps> = ({
                 100% Direct Farm Store
               </span>
               <span className="text-xs text-[#E6F0E4]">
-                Fresh Harvest â€¢ Zero Chemical Wax â€¢ Direct Fair Pricing
+                Fresh Harvest • Zero Chemical Wax • Direct Fair Pricing
               </span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight">
@@ -228,7 +228,7 @@ export const GroceryMarketplace: React.FC<GroceryMarketplaceProps> = ({
               <span>Cart ({cart.reduce((s, i) => s + i.qty, 0)})</span>
               {cart.length > 0 && (
                 <span className="text-xs font-black font-mono text-[#4A6741] ml-1">
-                  â‚¹{cartTotal}
+                  ₹{cartTotal}
                 </span>
               )}
             </button>
@@ -300,7 +300,7 @@ export const GroceryMarketplace: React.FC<GroceryMarketplaceProps> = ({
             onClick={() => setOrderSuccessMsg('')}
             className="text-[#827D6B] hover:text-[#2D3129]"
           >
-            âœ•
+            ✕
           </button>
         </div>
       )}
@@ -316,9 +316,9 @@ export const GroceryMarketplace: React.FC<GroceryMarketplaceProps> = ({
               <div className="flex items-center gap-2">
                 <span className="text-xs font-black text-[#D97757] uppercase tracking-wide">
                   {language === 'ta'
-                    ? 'à®šà¯†à®¯à®²à®¿à®²à¯ à®‰à®³à¯à®³ à®¨à¯‡à®°à®Ÿà®¿ à®†à®°à¯à®Ÿà®°à¯ à®ªà®¯à®£à®®à¯'
+                    ? 'செயலில் உள்ள நேரடி ஆர்டர் பயணம்'
                     : language === 'hi'
-                    ? 'à¤²à¤¾à¤‡à¤µ à¤‘à¤°à¥à¤¡à¤° à¤¡à¤¿à¤²à¥€à¤µà¤°à¥€ à¤¯à¤¾à¤¤à¥à¤°à¤¾'
+                    ? 'लाइव ऑर्डर डिलीवरी यात्रा'
                     : 'Live Active Order in Progress'}
                 </span>
                 <span className="font-mono text-xs font-bold text-[#2D3129] bg-white px-2 py-0.5 rounded-md border border-[#F2C0B0]">
@@ -326,7 +326,7 @@ export const GroceryMarketplace: React.FC<GroceryMarketplaceProps> = ({
                 </span>
               </div>
               <p className="text-xs text-[#2D3129] mt-0.5">
-                {activeInTransitOrder.items.map((i) => i.productName).join(', ')} â€¢{' '}
+                {activeInTransitOrder.items.map((i) => i.productName).join(', ')} •{' '}
                 <strong className="text-[#4A6741]">ETA: {activeInTransitOrder.estimatedDeliveryTime}</strong>
               </p>
             </div>
@@ -355,11 +355,11 @@ export const GroceryMarketplace: React.FC<GroceryMarketplaceProps> = ({
                 Fresh Harvest from Local Verified Farmers ({filteredProducts.length})
               </h3>
               <p className="text-xs text-[#827D6B]">
-                Direct farm gate dispatch to your home â€¢ Full traceability with farmer details
+                Direct farm gate dispatch to your home • Full traceability with farmer details
               </p>
             </div>
             <span className="text-xs text-[#4A6741] font-bold bg-[#E6F0E4] px-3 py-1 rounded-full border border-[#C5D9C1]">
-              âœ“ Grocery Household Eligible
+              ✓ Grocery Household Eligible
             </span>
           </div>
 
@@ -392,14 +392,14 @@ export const GroceryMarketplace: React.FC<GroceryMarketplaceProps> = ({
                         </span>
                         {product.organic && (
                           <span className="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-[#D97757] text-white shadow-xs">
-                            ðŸŒ¿ Natural / Organic
+                            🌿 Natural / Organic
                           </span>
                         )}
                       </div>
 
                       <div className="absolute bottom-2.5 right-2.5 bg-white/95 backdrop-blur-xs px-3 py-1 rounded-2xl shadow-xs border border-[#E6E2D3] text-right">
                         <span className="text-sm font-black text-[#4A6741] font-mono">
-                          â‚¹{product.expectedPrice}
+                          ₹{product.expectedPrice}
                         </span>
                         <span className="text-[10px] text-[#827D6B] font-medium">/{product.unit}</span>
                       </div>
@@ -468,9 +468,9 @@ export const GroceryMarketplace: React.FC<GroceryMarketplaceProps> = ({
               </h3>
               <p className="text-xs text-[#827D6B]">
                 {language === 'ta'
-                  ? 'à®µà®¿à®µà®šà®¾à®¯à®¿ à®…à®±à¯à®µà®Ÿà¯ˆ à®®à¯à®¤à®²à¯ à®‰à®™à¯à®•à®³à¯ à®µà¯€à®Ÿà¯ à®µà®°à¯ˆ à®¨à¯‡à®°à®Ÿà®¿ à®•à®£à¯à®•à®¾à®£à®¿à®ªà¯à®ªà¯'
+                  ? 'விவசாயி அறுவடை முதல் உங்கள் வீடு வரை நேரடி கண்காணிப்பு'
                   : language === 'hi'
-                  ? 'à¤–à¥‡à¤¤ à¤•à¥€ à¤•à¤Ÿà¤¾à¤ˆ à¤¸à¥‡ à¤²à¥‡à¤•à¤° à¤†à¤ªà¤•à¥‡ à¤ªà¤¤à¥‡ à¤¤à¤• à¤²à¤¾à¤‡à¤µ à¤‘à¤°à¥à¤¡à¤° à¤¸à¥à¤¥à¤¿à¤¤à¤¿'
+                  ? 'खेत की कटाई से लेकर आपके पते तक लाइव ऑर्डर स्थिति'
                   : 'Track your order lifecycle from farmer harvest to doorstep delivery'}
               </p>
             </div>
@@ -552,7 +552,7 @@ export const GroceryMarketplace: React.FC<GroceryMarketplaceProps> = ({
                       <div className="mt-1 space-y-0.5">
                         {order.items.map((i, idx) => (
                           <div key={idx} className="font-semibold text-[#2D3129]">
-                            â€¢ {i.productName} ({i.quantity} {i.unit})
+                            • {i.productName} ({i.quantity} {i.unit})
                           </div>
                         ))}
                       </div>
@@ -573,7 +573,7 @@ export const GroceryMarketplace: React.FC<GroceryMarketplaceProps> = ({
                         Total Amount
                       </span>
                       <div className="text-xl font-black text-[#4A6741] font-mono mt-0.5">
-                        â‚¹{order.totalAmount}
+                        ₹{order.totalAmount}
                       </div>
                       <span className="text-[10px] text-[#827D6B] block">
                         Direct Farm Settlement (Zero Commission)
@@ -648,7 +648,7 @@ export const GroceryMarketplace: React.FC<GroceryMarketplaceProps> = ({
                       <div className="flex-1 text-xs">
                         <h4 className="font-bold text-[#2D3129]">{item.product.name}</h4>
                         <span className="text-[#827D6B] block">
-                          â‚¹{item.product.expectedPrice}/{item.product.unit} â€¢ {item.product.farmerName}
+                          ₹{item.product.expectedPrice}/{item.product.unit} • {item.product.farmerName}
                         </span>
                       </div>
 
@@ -677,7 +677,7 @@ export const GroceryMarketplace: React.FC<GroceryMarketplaceProps> = ({
               <div className="pt-4 border-t border-[#E6E2D3] space-y-3">
                 <div className="flex items-center justify-between text-sm font-bold">
                   <span className="text-[#827D6B]">Subtotal (Direct to Farmer)</span>
-                  <span className="text-xl font-black text-[#4A6741] font-mono">â‚¹{cartTotal}</span>
+                  <span className="text-xl font-black text-[#4A6741] font-mono">₹{cartTotal}</span>
                 </div>
 
                 <button
@@ -749,7 +749,7 @@ export const GroceryMarketplace: React.FC<GroceryMarketplaceProps> = ({
               <div className="p-4 bg-[#E6F0E4] border border-[#C5D9C1] rounded-2xl text-xs text-[#2D3129] space-y-1.5">
                 <div className="flex justify-between">
                   <span className="text-[#827D6B]">Farm Items Total:</span>
-                  <span className="font-bold text-[#2D3129]">â‚¹{cartTotal}</span>
+                  <span className="font-bold text-[#2D3129]">₹{cartTotal}</span>
                 </div>
                 <div className="flex justify-between">
                   <span className="text-[#827D6B]">Direct Delivery Fee:</span>
@@ -757,7 +757,7 @@ export const GroceryMarketplace: React.FC<GroceryMarketplaceProps> = ({
                 </div>
                 <div className="flex justify-between font-black text-sm pt-1.5 border-t border-[#C5D9C1]">
                   <span>Total Payable:</span>
-                  <span className="font-mono text-[#4A6741] text-base">â‚¹{cartTotal}</span>
+                  <span className="font-mono text-[#4A6741] text-base">₹{cartTotal}</span>
                 </div>
               </div>
 
@@ -783,4 +783,3 @@ export const GroceryMarketplace: React.FC<GroceryMarketplaceProps> = ({
     </div>
   );
 };
-

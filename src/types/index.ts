@@ -281,4 +281,3 @@ export interface UnsoldStockAlert {
 export type BulkRFQ = BulkRequirement;
 export type NegotiationOffer = BulkOffer;
 
-

@@ -88,7 +88,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
           </div>
           <div className="bg-white/10 p-3.5 rounded-2xl border border-white/15">
             <span className="text-[11px] text-[#E6E2D3] block font-medium">Total Platform GMV</span>
-            <span className="text-2xl font-black text-[#D97757] font-mono">â‚¹{totalGMV.toLocaleString('en-IN')}</span>
+            <span className="text-2xl font-black text-[#D97757] font-mono">₹{totalGMV.toLocaleString('en-IN')}</span>
           </div>
           <div className="bg-white/10 p-3.5 rounded-2xl border border-white/15">
             <span className="text-[11px] text-[#E6E2D3] block font-medium">Solar Cold Chain Capacity</span>
@@ -101,9 +101,9 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
       <div className="flex items-center gap-2 border-b border-[#E6E2D3] pb-3 flex-wrap">
         {[
           { id: 'OVERVIEW', label: 'Platform Summary & Orders' },
-          { id: 'ELIGIBILITY', label: 'ðŸ›¡ï¸ Strict Product Rule Inspector' },
-          { id: 'COLD_CHAIN', label: 'â„ï¸ Solar Cold Rooms IoT' },
-          { id: 'USERS', label: 'ðŸ‘¥ User Verifications' },
+          { id: 'ELIGIBILITY', label: '🛡️ Strict Product Rule Inspector' },
+          { id: 'COLD_CHAIN', label: '❄️ Solar Cold Rooms IoT' },
+          { id: 'USERS', label: '👥 User Verifications' },
         ].map((tab) => (
           <button
             key={tab.id}
@@ -166,17 +166,17 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                         <td className="py-2.5 text-[#2D3129]">{p.farmerName}</td>
                         <td className="py-2.5">
                           <span className="px-2.5 py-0.5 bg-[#E6F0E4] text-[#4A6741] rounded-full font-bold text-[10px] border border-[#C5D9C1]">
-                            âœ“ Allowed
+                            ✓ Allowed
                           </span>
                         </td>
                         <td className="py-2.5">
                           {bulkAllowed.allowed ? (
                             <span className="px-2.5 py-0.5 bg-[#E6F0E4] text-[#4A6741] rounded-full font-bold text-[10px] border border-[#C5D9C1]">
-                              âœ“ Allowed
+                              ✓ Allowed
                             </span>
                           ) : (
                             <span className="px-2.5 py-0.5 bg-[#FDF0EC] text-[#D97757] rounded-full font-bold text-[10px] border border-[#F3C4B6]">
-                              âœ• BLOCKED ({bulkAllowed.reason})
+                              ✕ BLOCKED ({bulkAllowed.reason})
                             </span>
                           )}
                         </td>
@@ -223,7 +223,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                   <div>
                     <span className="text-[10px] text-[#827D6B] block font-semibold">Temperature</span>
                     <span className="text-base font-black text-[#2D3129] font-mono">
-                      {room.currentTempCelsius}Â°C
+                      {room.currentTempCelsius}°C
                     </span>
                   </div>
                   <div>
@@ -294,7 +294,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                         {o.buyerRole}
                       </span>
                     </td>
-                    <td className="py-2.5 font-mono font-bold text-[#4A6741]">â‚¹{o.totalAmount}</td>
+                    <td className="py-2.5 font-mono font-bold text-[#4A6741]">₹{o.totalAmount}</td>
                     <td className="py-2.5">
                       <span className="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-[#E6F0E4] text-[#4A6741] border border-[#C5D9C1]">
                         {o.status}
@@ -333,4 +333,3 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
     </div>
   );
 };
-
